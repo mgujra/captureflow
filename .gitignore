@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# ---- Node / Next.js (see also web/.gitignore) ----
+web/node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+
+# ---- Secrets / env ----
+.env
+.env.*
+!.env.example
+!web/.env.local.example
+
+# ---- Generated data (rebuilt by scripts; fixtures + config + live opportunities ARE committed) ----
+data/index/
+data/drafts/
+data/exports/
+data/price/
+data/outbox/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# SQLite lives wherever CAPTUREFLOW_DB points (e.g. server/data/) — never commit any of it
+**/*.db
+**/*.db-wal
+**/*.db-shm
+
+# ---- temp ingestion scratch ----
+data/live/_new.json
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/

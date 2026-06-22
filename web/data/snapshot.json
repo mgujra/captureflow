@@ -1,0 +1,1624 @@
+{
+  "generated": "2026-06-21T09:00",
+  "source": "Google Drive",
+  "metrics": {
+    "ingested": 24,
+    "needs_action": 5,
+    "in_pursuit": 1,
+    "submitted": 1
+  },
+  "opportunities": [
+    {
+      "notice_id": "2103-08021",
+      "title": "LiDAR Data Acquisition",
+      "agency": "Cook County Government, Illinois",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2021-11-10",
+      "pwin": 0.778,
+      "status": "Submitted",
+      "action_needed": false
+    },
+    {
+      "notice_id": "dubuque-2026-ortho",
+      "title": "2026 Digital Orthophotography",
+      "agency": "County of Dubuque, Iowa",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-08-08",
+      "pwin": 0.778,
+      "status": "Awaiting pricing",
+      "action_needed": true
+    },
+    {
+      "notice_id": "truckee-aerial-lidar-2025",
+      "title": "Aerial Imagery and Lidar Acquisition Project",
+      "agency": "Town of Truckee",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2026-01-15",
+      "pwin": 0.774,
+      "status": "Awaiting bid",
+      "action_needed": true
+    },
+    {
+      "notice_id": "durham-tax-parcel-2019",
+      "title": "Tax Parcel Map Project",
+      "agency": "Town of Durham, New Hampshire",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2019-04-05",
+      "pwin": 0.77,
+      "status": "Awaiting bid",
+      "action_needed": true
+    },
+    {
+      "notice_id": "FY26-01-RFP",
+      "title": "2026 High Resolution Imagery Collection Project",
+      "agency": "Sacramento Area Council of Governments",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-08-26",
+      "pwin": 0.768,
+      "status": "Awaiting bid",
+      "action_needed": true
+    },
+    {
+      "notice_id": "RFP-2025-050VF",
+      "title": "Acquisition of County-Wide Orthoimagery and Oblique Imagery",
+      "agency": "Erie County Office of Geographic Information Services",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-12-22",
+      "pwin": 0.767,
+      "status": "Awaiting bid",
+      "action_needed": true
+    },
+    {
+      "notice_id": "23-04",
+      "title": "Cloud Migration Discovery and Strategy Services, IAM Strategy, and Zero Trust Network Access Strategy",
+      "agency": "Indiana Public Retirement System",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2024-02-20",
+      "pwin": 0.748,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "atchison-cloud-2025",
+      "title": "Cloud Migration and Endpoint Transition Services",
+      "agency": "City of Atchison, Kansas",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-07-14",
+      "pwin": 0.744,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "071658",
+      "title": "Maximo Azure Cloud Migration and Support",
+      "agency": "Port of Tacoma",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2022-03-11",
+      "pwin": 0.742,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "10089626-20-W",
+      "title": "Mobility Data Analytics Platform",
+      "agency": "City of San Diego, California",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2020-03-30",
+      "pwin": 0.698,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "2021-05",
+      "title": "Comprehensive Electronic Health Records System",
+      "agency": "County of Glenn Health and Human Services Agency, California",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2021-12-10",
+      "pwin": 0.698,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "RFP-26-0047",
+      "title": "Electronic Health Record (EHR) System and Implementation",
+      "agency": "Hidalgo County Health Department and Human Services",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2026-03-25",
+      "pwin": 0.698,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "2023-352",
+      "title": "Electronic Health Record (EHR) Solution",
+      "agency": "Oneida County Health Department, New York",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2023-08-15",
+      "pwin": 0.697,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "17-27",
+      "title": "Data Visualization and Analysis / Business Intelligence Platform",
+      "agency": "City of Ann Arbor, Michigan",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2017-09-29",
+      "pwin": 0.688,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "DHR25008-HDW",
+      "title": "Health Data Warehouse Services",
+      "agency": "State of Delaware, Statewide Benefits Office",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-10-10",
+      "pwin": 0.688,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "allentown-data-warehousing-2026",
+      "title": "Data Warehousing Services",
+      "agency": "Allentown School District",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2026-02-06",
+      "pwin": 0.688,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "RFP-38-24-002-IT",
+      "title": "Custom Application Development for Public Usage",
+      "agency": "Superior Court of California, County of San Francisco",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2025-05-30",
+      "pwin": 0.684,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "millcreek-web-2023",
+      "title": "Website Design and Development",
+      "agency": "City of Mill Creek, Washington",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2023-12-29",
+      "pwin": 0.68,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "002.21.B5",
+      "title": "Managed Security Services Solution",
+      "agency": "Howard County Public School System",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2020-09-02",
+      "pwin": 0.679,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "21-RFP-IT-460",
+      "title": "Cyber Security Assessment, Resilience Program, and Implementation Plan",
+      "agency": "City of Gilroy",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2021-08-17",
+      "pwin": 0.679,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "COSITRFP1902",
+      "title": "Managed Detection & Response and Security Assessments",
+      "agency": "City of Snoqualmie",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2019-06-15",
+      "pwin": 0.678,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "18-04-P",
+      "title": "Mobile Application Development",
+      "agency": "City of Santa Fe",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2017-09-15",
+      "pwin": 0.676,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "24-033",
+      "title": "Cybersecurity Penetration Testing",
+      "agency": "City of Fremont, California",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "2024-06-18",
+      "pwin": 0.674,
+      "status": "Triaged",
+      "action_needed": false
+    },
+    {
+      "notice_id": "2023-070",
+      "title": "SLDS Data Warehouse Mapping to CEDS",
+      "agency": "State of New Hampshire, Education Department",
+      "sector": "civil",
+      "naics": "",
+      "due_date": "",
+      "pwin": 0.667,
+      "status": "Triaged",
+      "action_needed": false
+    }
+  ],
+  "todos": [
+    {
+      "id": "todo-dubuque-2026-ortho",
+      "notice_id": "dubuque-2026-ortho",
+      "title": "2026 Digital Orthophotography",
+      "type": "Pricing / final approval",
+      "created": "2026-06-21T09:56",
+      "pwin": 0.778
+    },
+    {
+      "id": "todo-truckee-aerial-lidar-2025",
+      "notice_id": "truckee-aerial-lidar-2025",
+      "title": "Aerial Imagery and Lidar Acquisition Project",
+      "type": "Bid / no-bid decision",
+      "created": "2026-06-21T09:21",
+      "pwin": 0.774
+    },
+    {
+      "id": "todo-durham-tax-parcel-2019",
+      "notice_id": "durham-tax-parcel-2019",
+      "title": "Tax Parcel Map Project",
+      "type": "Bid / no-bid decision",
+      "created": "2026-06-21T09:21",
+      "pwin": 0.77
+    },
+    {
+      "id": "todo-FY26-01-RFP",
+      "notice_id": "FY26-01-RFP",
+      "title": "2026 High Resolution Imagery Collection Project",
+      "type": "Bid / no-bid decision",
+      "created": "2026-06-21T09:21",
+      "pwin": 0.768
+    },
+    {
+      "id": "todo-RFP-2025-050VF",
+      "notice_id": "RFP-2025-050VF",
+      "title": "Acquisition of County-Wide Orthoimagery and Oblique Imagery",
+      "type": "Bid / no-bid decision",
+      "created": "2026-06-21T09:21",
+      "pwin": 0.767
+    }
+  ],
+  "details": {
+    "2103-08021": {
+      "meta": {
+        "agency": "Cook County Government, Illinois",
+        "agency_abbr": "Cook County",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "2103-08021",
+        "posted_date": "",
+        "due_date": "2021-11-10",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.778,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "Cook County, Illinois seeks consultants to capture LiDAR data and create county-wide digital elevation products and a new topographic database for its enterprise GIS, conforming to USGS QL1 requirements.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        },
+        {
+          "agent": "Analyst",
+          "action": "RFP shred -> compliance matrix",
+          "outcome": "5 requirements",
+          "at": "2026-06-21T09:21"
+        },
+        {
+          "agent": "Solution Architect",
+          "action": "market-tech RAG -> blueprint + BOM",
+          "outcome": "3 modern components, BOM $13,500/mo",
+          "at": "2026-06-21T09:28"
+        },
+        {
+          "agent": "Writer",
+          "action": "draft (round 1)",
+          "outcome": "coverage 100.0%",
+          "at": "2026-06-21T09:35"
+        },
+        {
+          "agent": "Reviewer",
+          "action": "compliance/grounding gate",
+          "outcome": "pass (cov 100.0%, grnd 1.0)",
+          "at": "2026-06-21T09:42"
+        },
+        {
+          "agent": "Pricing",
+          "action": "cost model + price volume",
+          "outcome": "$10,282,704; PTW 1.0",
+          "at": "2026-06-21T09:49"
+        },
+        {
+          "agent": "Package",
+          "action": "assemble final package",
+          "outcome": "ready_for_final_review",
+          "at": "2026-06-21T09:56"
+        }
+      ],
+      "artifacts": [
+        {
+          "kind": "Proposal (Word)",
+          "url": "/artifacts/2103-08021_proposal.docx"
+        },
+        {
+          "kind": "Price volume (Excel)",
+          "url": "/artifacts/2103-08021_price_volume.xlsx"
+        }
+      ],
+      "package": {
+        "notice_id": "2103-08021",
+        "title": "LiDAR Data Acquisition",
+        "status": "ready_for_final_review",
+        "verdict": "pass",
+        "coverage_pct": 100.0,
+        "grounding_pct": 1.0,
+        "sections": [
+          "technical_approach",
+          "exec_summary",
+          "management_approach",
+          "staffing",
+          "past_performance",
+          "pricing_summary"
+        ],
+        "open_findings": 0,
+        "total_evaluated_price": 10282704.0,
+        "price_competitiveness": 1.0,
+        "price_workbook": "/Users/mohang/claude/Projects/Gen AI Academy - Project 3/Multi-Agent System/captureflow/data/price/2103-08021_price_volume.xlsx"
+      },
+      "source_url": "https://apps.cookcountyil.gov/Procurement_EDS/FileDropCC/2103-08021.pdf"
+    },
+    "dubuque-2026-ortho": {
+      "meta": {
+        "agency": "County of Dubuque, Iowa",
+        "agency_abbr": "Dubuque County",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "dubuque-2026-ortho",
+        "posted_date": "2025-07-11",
+        "due_date": "2025-08-08",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.778,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "Dubuque County, Iowa seeks mapping firms to perform Spring 2026 leaf-off aerial flights and produce natural color digital orthorectified photography for a new orthophoto base map supporting the GIS parcel database.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        },
+        {
+          "agent": "Analyst",
+          "action": "RFP shred -> compliance matrix",
+          "outcome": "5 requirements",
+          "at": "2026-06-21T09:21"
+        },
+        {
+          "agent": "Solution Architect",
+          "action": "market-tech RAG -> blueprint + BOM",
+          "outcome": "3 modern components, BOM $13,500/mo",
+          "at": "2026-06-21T09:28"
+        },
+        {
+          "agent": "Writer",
+          "action": "draft (round 1)",
+          "outcome": "coverage 100.0%",
+          "at": "2026-06-21T09:35"
+        },
+        {
+          "agent": "Reviewer",
+          "action": "compliance/grounding gate",
+          "outcome": "pass (cov 100.0%, grnd 1.0)",
+          "at": "2026-06-21T09:42"
+        },
+        {
+          "agent": "Pricing",
+          "action": "cost model + price volume",
+          "outcome": "$10,282,704; PTW 1.0",
+          "at": "2026-06-21T09:49"
+        },
+        {
+          "agent": "Package",
+          "action": "assemble final package",
+          "outcome": "ready_for_final_review",
+          "at": "2026-06-21T09:56"
+        }
+      ],
+      "artifacts": [
+        {
+          "kind": "Proposal (Word)",
+          "url": "/artifacts/dubuque-2026-ortho_proposal.docx"
+        },
+        {
+          "kind": "Price volume (Excel)",
+          "url": "/artifacts/dubuque-2026-ortho_price_volume.xlsx"
+        }
+      ],
+      "package": {
+        "notice_id": "dubuque-2026-ortho",
+        "title": "2026 Digital Orthophotography",
+        "status": "ready_for_final_review",
+        "verdict": "pass",
+        "coverage_pct": 100.0,
+        "grounding_pct": 1.0,
+        "sections": [
+          "technical_approach",
+          "exec_summary",
+          "management_approach",
+          "staffing",
+          "past_performance",
+          "pricing_summary"
+        ],
+        "open_findings": 0,
+        "total_evaluated_price": 10282704.0,
+        "price_competitiveness": 1.0,
+        "price_workbook": "/Users/mohang/claude/Projects/Gen AI Academy - Project 3/Multi-Agent System/captureflow/data/price/dubuque-2026-ortho_price_volume.xlsx"
+      },
+      "source_url": "https://dubuquecountyiowa.gov/DocumentCenter/View/7831/Dubuque-County-Aerial-Mapping-PDF"
+    },
+    "truckee-aerial-lidar-2025": {
+      "meta": {
+        "agency": "Town of Truckee",
+        "agency_abbr": "Town of Truckee",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "truckee-aerial-lidar-2025",
+        "posted_date": "2025-11-21",
+        "due_date": "2026-01-15",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.774,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.984
+      },
+      "background": "The Town of Truckee and partner agencies seek aerial orthophotography and LiDAR data collection in the North Lake Tahoe/Truckee area to support planning, asset mapping, forest health, and infrastructure management on a five-year cycle.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.townoftruckee.gov/DocumentCenter/View/3664"
+    },
+    "durham-tax-parcel-2019": {
+      "meta": {
+        "agency": "Town of Durham, New Hampshire",
+        "agency_abbr": "Town of Durham NH",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "durham-tax-parcel-2019",
+        "posted_date": "",
+        "due_date": "2019-04-05",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.77,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.969
+      },
+      "background": "The Town of Durham, NH seeks to develop digital tax maps and a GIS-based parcel fabric for ~2,635 parcels, replacing an inaccurate 1998 dataset, using ESRI's parcel fabric and Local Government Information Model.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.ci.durham.nh.us/sites/default/files/fileattachments/assessing/page/55019/parcel-gis_project_rfp_-_durham.pdf"
+    },
+    "FY26-01-RFP": {
+      "meta": {
+        "agency": "Sacramento Area Council of Governments",
+        "agency_abbr": "SACOG",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "FY26-01-RFP",
+        "posted_date": "2025-07-02",
+        "due_date": "2025-08-26",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.768,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.962
+      },
+      "background": "SACOG, representing six counties and twenty-two cities, seeks aerial imagery providers to update orthogonal and oblique imagery for the Sacramento Region Aerial Imagery Cooperative in Feb-Apr 2026, feeding ArcGIS, Intergraph, and AutoCAD systems.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://media.governmentnavigator.com/media/bid/1751569969_2025-07-03_FY26-01-RFP.pdf"
+    },
+    "RFP-2025-050VF": {
+      "meta": {
+        "agency": "Erie County Office of Geographic Information Services",
+        "agency_abbr": "Erie County OGIS",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "RFP-2025-050VF",
+        "posted_date": "2025-12-05",
+        "due_date": "2025-12-22",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.767,
+      "recommendation": "bid",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.959
+      },
+      "background": "Erie County, NY seeks aerial imagery firms to collect and deliver high-resolution county-wide orthogonal and oblique digital aerial imagery over a five-year contract covering ~1,060 square miles, integrating with ESRI ArcGIS and a secure cloud viewer.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www3.erie.gov/purchasing/sites/www3.erie.gov.purchasing/files/2025-12/rfp-for-ogis-aerial-imagery_2025_1205.pdf"
+    },
+    "23-04": {
+      "meta": {
+        "agency": "Indiana Public Retirement System",
+        "agency_abbr": "INPRS",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "23-04",
+        "posted_date": "2024-01-09",
+        "due_date": "2024-02-20",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.748,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.85,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "INPRS, an independent instrumentality of the State of Indiana that administers 16 public retirement funds, is soliciting IT consulting services to assess its current systems and produce a digital transformation roadmap. The engagement covers application assessment and cloud migration strategy, an Identity & Access Management (IAM) strategy, and a SASE/Zero Trust Network Access (ZTNA) strategy.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.in.gov/inprs/files/RFP23-04CloudMigrationIdentityAccessMgmt.pdf"
+    },
+    "atchison-cloud-2025": {
+      "meta": {
+        "agency": "City of Atchison, Kansas",
+        "agency_abbr": "Atchison",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "atchison-cloud-2025",
+        "posted_date": "",
+        "due_date": "2025-07-14",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.744,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.85,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.985
+      },
+      "background": "The City of Atchison, Kansas seeks a vendor to migrate four on-premises servers to the cloud, transition core IT services to Microsoft 365, and modernize infrastructure including migrating Active Directory to Entra ID and file shares to SharePoint/OneDrive.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://cityofatchison.com/wp-content/uploads/2025/07/cloud-migration-and-endpoint-transition-services.pdf"
+    },
+    "071658": {
+      "meta": {
+        "agency": "Port of Tacoma",
+        "agency_abbr": "Port of Tacoma",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "071658",
+        "posted_date": "2022-02-14",
+        "due_date": "2022-03-11",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.742,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.85,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.979
+      },
+      "background": "The Port of Tacoma seeks firms to migrate its on-premises IBM Maximo EAM v7.6 to its Azure tenant and provide ongoing managed administration, patching, upgrade, and support under a three-year contract.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://s3.us-west-2.amazonaws.com/portoftacoma.com.if-us-west-2/prod/2022-02/Maximo%20Cloud%20Migration%20and%20Support%20RFP.pdf"
+    },
+    "10089626-20-W": {
+      "meta": {
+        "agency": "City of San Diego, California",
+        "agency_abbr": "San Diego",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "10089626-20-W",
+        "posted_date": "2020-02-25",
+        "due_date": "2020-03-30",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.698,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.6,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "The City of San Diego seeks a Data Analytics Platform to monitor compliance with shared mobility device regulations (scooters, e-bikes), ingesting real-time MDS data feeds from multiple operators and supporting 35-50 users across 10+ departments.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.sandiego.gov/sites/default/files/executed_contract_rfp_10089626-20-w_mobility_data_analytics_platform.pdf"
+    },
+    "2021-05": {
+      "meta": {
+        "agency": "County of Glenn Health and Human Services Agency, California",
+        "agency_abbr": "Glenn County HHSA",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "2021-05",
+        "posted_date": "",
+        "due_date": "2021-12-10",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.698,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.5,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "Glenn County's Health and Human Services Agency (California) seeks a comprehensive, certified Electronic Health Records system to replace its current vendor-hosted system, providing EHR, billing, claiming, and managed care software with maintenance.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.countyofglenn.net/sites/default/files/Bid_Manager/RFP%202021-05%20EHRS%20Complete.pdf"
+    },
+    "RFP-26-0047": {
+      "meta": {
+        "agency": "Hidalgo County Health Department and Human Services",
+        "agency_abbr": "Hidalgo County",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "RFP-26-0047",
+        "posted_date": "2026-03-07",
+        "due_date": "2026-03-25",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.698,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.5,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "Hidalgo County, Texas seeks proposals for an Electronic Health Record (EHR) system and its implementation for its Health Department & Human Services, with detailed requirements and federal compliance attachments.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://media.governmentnavigator.com/media/bid/1773093000_03-09-2026_RFP-26-0047-03-25-04.pdf"
+    },
+    "2023-352": {
+      "meta": {
+        "agency": "Oneida County Health Department, New York",
+        "agency_abbr": "OCHD",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "2023-352",
+        "posted_date": "2023-07-14",
+        "due_date": "2023-08-15",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.697,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 1.0,
+        "technical_fit": 0.5,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.999
+      },
+      "background": "Oneida County, New York seeks an integrated, cloud-based Electronic Health Record (EHR) solution for its Health Department with case, clinical, and financial management features, integration with New York State public health systems, and migration from eClinicalWorks.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://oneidacountyny.gov/assets/Purchasing/Docs/RFPs/RFP-2023-352-Electronic-Health-Record.pdf"
+    },
+    "17-27": {
+      "meta": {
+        "agency": "City of Ann Arbor, Michigan",
+        "agency_abbr": "Ann Arbor",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "17-27",
+        "posted_date": "",
+        "due_date": "2017-09-29",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.688,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "The City of Ann Arbor seeks a Data Visualization/Business Intelligence platform plus implementation services enabling self-service reporting across City datasets, aggregating localized line-of-business data into an enterprise view.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.a2gov.org/media/twdfx4rh/rfp_17-27_document.pdf"
+    },
+    "DHR25008-HDW": {
+      "meta": {
+        "agency": "State of Delaware, Statewide Benefits Office",
+        "agency_abbr": "Delaware SEBC",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "DHR25008-HDW",
+        "posted_date": "2025-08-27",
+        "due_date": "2025-10-10",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.688,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "Delaware's State Employee Benefits Committee seeks a vendor to administer its Health Data Warehouse, storing medical, health management, and pharmacy claims and eligibility data for the ~123,000-member Group Health Insurance Program, with an end-to-end data warehousing and analytics solution.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://dhr.delaware.gov/benefits/sebc/documents/2025/0729-health-data-warehouse-rfp.pdf"
+    },
+    "allentown-data-warehousing-2026": {
+      "meta": {
+        "agency": "Allentown School District",
+        "agency_abbr": "ASD",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "allentown-data-warehousing-2026",
+        "posted_date": "2026-01-26",
+        "due_date": "2026-02-06",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.688,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 1.0
+      },
+      "background": "The Allentown School District (Pennsylvania) seeks a vendor to provide enterprise data warehousing services consolidating instructional and operational systems into a single authoritative warehouse with ETL, cloud warehousing, modeling, and dashboards over a three-year term.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://resources.finalsite.net/images/v1769475596/allentownsdorg/kvuzmogpsmqvqrknc4uu/RFPforDataWarehousingServices12626docx.pdf"
+    },
+    "RFP-38-24-002-IT": {
+      "meta": {
+        "agency": "Superior Court of California, County of San Francisco",
+        "agency_abbr": "SF Superior Court",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "RFP-38-24-002-IT",
+        "posted_date": "2025-04-29",
+        "due_date": "2025-05-30",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.684,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.6,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.946
+      },
+      "background": "The San Francisco Superior Court ACCESS Center seeks vendors to design, develop, and deploy a cross-platform, external-facing application for public use, with first iteration go-live within eight months of an ~July 2025 start.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://sf.courts.ca.gov/system/files/general/rfp-38-24-002-it-custom-application-development-public-usage_0.pdf"
+    },
+    "millcreek-web-2023": {
+      "meta": {
+        "agency": "City of Mill Creek, Washington",
+        "agency_abbr": "Mill Creek",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "millcreek-web-2023",
+        "posted_date": "2023-12-04",
+        "due_date": "2023-12-29",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.68,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.6,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.931
+      },
+      "background": "The City of Mill Creek, Washington seeks a firm to re-design, develop, and implement a new mobile-first website including a CMS and secure hosting, structured into content, design, and development with an Agile approach for ongoing improvements.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_9100852/File/RFP2023-COMC_WebsiteDesign.pdf"
+    },
+    "002.21.B5": {
+      "meta": {
+        "agency": "Howard County Public School System",
+        "agency_abbr": "HCPSS",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "002.21.B5",
+        "posted_date": "2020-08-05",
+        "due_date": "2020-09-02",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.679,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.965
+      },
+      "background": "Howard County Public School System (Maryland) seeks a managed detection and response (MDR) security solution for a 77-school district, delivering 24x7 monitoring, threat hunting, and incident response across on-premises and cloud systems.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://purchasing.hcpss.org/sites/default/files/2020-08/RFP%20002.21.B5%20Managed%20Security%20Services%20Solution_0.pdf"
+    },
+    "21-RFP-IT-460": {
+      "meta": {
+        "agency": "City of Gilroy",
+        "agency_abbr": "City of Gilroy",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "21-RFP-IT-460",
+        "posted_date": "2021-07-16",
+        "due_date": "2021-08-17",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.679,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.965
+      },
+      "background": "The City of Gilroy, California seeks a technology security firm to audit and assess the security of the city's network and systems, then create a Cyber Resilience Program and Implementation Plan tied to the CIS Controls.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.cityofgilroy.org/DocumentCenter/View/11955/21-RFP-IT-460---City-of-Gilroy---Cyber-Security-Assessment-RFP---Final"
+    },
+    "COSITRFP1902": {
+      "meta": {
+        "agency": "City of Snoqualmie",
+        "agency_abbr": "City of Snoqualmie",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "COSITRFP1902",
+        "posted_date": "",
+        "due_date": "2019-06-15",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.678,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.962
+      },
+      "background": "The City of Snoqualmie, Washington seeks a vendor to provide a Managed Detection and Response (MDR) platform plus security assessments, monitoring network security equipment and core servers and forwarding data to a secure operations center.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://mrsc.org/getmedia/1f6c3d18-a318-4fb7-b834-fa38114102fa/s63mdrcybersec.pdf"
+    },
+    "18-04-P": {
+      "meta": {
+        "agency": "City of Santa Fe",
+        "agency_abbr": "City of Santa Fe",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "18-04-P",
+        "posted_date": "2017-08-17",
+        "due_date": "2017-09-15",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.676,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.6,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.914
+      },
+      "background": "The City of Santa Fe seeks developers to design, develop, and deploy iOS and Android apps: a tourism wayfinding app and a Summer Youth Culture Passport app, with hosting and maintenance over a multi-year contract.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://santafenm.gov/media/rfps_docs/1804P.pdf"
+    },
+    "24-033": {
+      "meta": {
+        "agency": "City of Fremont, California",
+        "agency_abbr": "Fremont",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "24-033",
+        "posted_date": "2024-05-08",
+        "due_date": "2024-06-18",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.674,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.948
+      },
+      "background": "The City of Fremont, California requests cybersecurity penetration testing of public-facing and internal systems to identify vulnerabilities, benchmark against NIST, and enhance the City's cybersecurity program.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://media.governmentnavigator.com/media/bid/1715620543_RFP_24-033_Cybersecurity_Penetration_Testing.pdf"
+    },
+    "2023-070": {
+      "meta": {
+        "agency": "State of New Hampshire, Education Department",
+        "agency_abbr": "NHED",
+        "sector": "civil",
+        "naics": "",
+        "set_aside": "None (full and open)",
+        "contract_type": "TBD",
+        "solicitation_no": "2023-070",
+        "posted_date": "",
+        "due_date": "",
+        "security_baseline": "FedRAMP Moderate"
+      },
+      "pwin": 0.667,
+      "recommendation": "review",
+      "factors": {
+        "customer_knowledge": 0.5,
+        "past_performance_fit": 0.55,
+        "technical_fit": 0.9,
+        "competition_intensity": 0.45,
+        "incumbent_status": 0.35,
+        "naics_fit": 0.35,
+        "price_competitiveness": 0.916
+      },
+      "background": "The New Hampshire Education Department seeks a vendor to map its State Longitudinal Data System (SLDS) warehouse tables to a Common Educational Data Standards (CEDS) model and create ETL code to migrate data from legacy databases to the new model.",
+      "timeline": [
+        {
+          "agent": "Scout",
+          "action": "ingested from Google Drive",
+          "outcome": "24 RFP documents",
+          "at": "2026-06-21T09:00"
+        },
+        {
+          "agent": "Sector Router",
+          "action": "classify sector + load profile",
+          "outcome": "tagged",
+          "at": "2026-06-21T09:07"
+        },
+        {
+          "agent": "Qualifier",
+          "action": "sector-weighted Pwin",
+          "outcome": "scored + ranked",
+          "at": "2026-06-21T09:14"
+        }
+      ],
+      "artifacts": [],
+      "package": null,
+      "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/rfp-2023-070-ceds-mapping-rfp.pdf"
+    }
+  }
+}

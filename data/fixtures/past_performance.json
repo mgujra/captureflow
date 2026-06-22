@@ -1,0 +1,67 @@
+[
+  {
+    "id": "pp_c63d3609fa",
+    "project": "Cloud Migration and DevSecOps for ODNI",
+    "agency": "Office of the Director of National Intelligence",
+    "agency_abbr": "ODNI",
+    "sector": "national_security",
+    "tech_domain": "cloud_platform",
+    "contract_value_m": 18.5,
+    "period": "2021-2024",
+    "role": "Prime",
+    "cpars_rating": "Very Good",
+    "summary": "EFSC delivered cloud migration and devsecops for ODNI, modernizing manual deployments to containerized microservices on EKS, Terraform IaC. Outcomes included improved availability, reduced manual effort, and an accredited security posture."
+  },
+  {
+    "id": "pp_af2fc7a318",
+    "project": "Digital Services and Custom Software for DLA",
+    "agency": "Defense Logistics Agency",
+    "agency_abbr": "DLA",
+    "sector": "defense",
+    "tech_domain": "software_dev",
+    "contract_value_m": 18.5,
+    "period": "2021-2024",
+    "role": "Prime",
+    "cpars_rating": "Satisfactory",
+    "summary": "EFSC delivered digital services and custom software for DLA, modernizing waterfall delivery to React front-end, API-first services. Outcomes included improved availability, reduced manual effort, and an accredited security posture."
+  },
+  {
+    "id": "pp_9f1364690a",
+    "project": "Geospatial Analytics Support for HHS",
+    "agency": "Department of Health and Human Services",
+    "agency_abbr": "HHS",
+    "sector": "civil",
+    "tech_domain": "geospatial",
+    "contract_value_m": 24.0,
+    "period": "2021-2024",
+    "role": "Prime",
+    "cpars_rating": "Exceptional",
+    "summary": "EFSC delivered geospatial analytics support for HHS, modernizing desktop GIS workstations to cloud-native geospatial pipeline, ML-assisted object detection. Outcomes included improved availability, reduced manual effort, and an accredited security posture."
+  },
+  {
+    "id": "pp_686057bb37",
+    "project": "Health Data Interoperability for U.S. Army",
+    "agency": "Department of the Army",
+    "agency_abbr": "U.S. Army",
+    "sector": "defense",
+    "tech_domain": "health_it",
+    "contract_value_m": 8.2,
+    "period": "2021-2024",
+    "role": "Prime",
+    "cpars_rating": "Exceptional",
+    "summary": "EFSC delivered health data interoperability for U.S. Army, modernizing siloed clinical databases to FHIR APIs, event-driven integration. Outcomes included improved availability, reduced manual effort, and an accredited security posture."
+  },
+  {
+    "id": "pp_fa5f4a543d",
+    "project": "Health Data Interoperability for NGA",
+    "agency": "National Geospatial-Intelligence Agency",
+    "agency_abbr": "NGA",
+    "sector": "national_security",
+    "tech_domain": "health_it",
+    "contract_value_m": 12.0,
+    "period": "2021-2024",
+    "role": "Prime",
+    "cpars_rating": "Very Good",
+    "summary": "EFSC delivered health data interoperability for NGA, modernizing point-to-point HL7 interfaces to FHIR APIs, event-driven integration. Outcomes included improved availability, reduced manual effort, and an accredited security posture."
+  }
+]

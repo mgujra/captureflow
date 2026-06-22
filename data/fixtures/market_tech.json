@@ -1,0 +1,183 @@
+[
+  {
+    "id": "mt_1ac0dc6ff6",
+    "tech_domain": "data_pipeline",
+    "legacy": "on-prem Hadoop/HDFS",
+    "modern": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "tradeoffs": "Modern managed services replace on-prem Hadoop/HDFS: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_8d3a237715",
+    "tech_domain": "data_pipeline",
+    "legacy": "hand-coded ETL",
+    "modern": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "tradeoffs": "Modern managed services replace hand-coded ETL: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_191d07677a",
+    "tech_domain": "data_pipeline",
+    "legacy": "Oracle data warehouse",
+    "modern": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "tradeoffs": "Modern managed services replace Oracle data warehouse: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_e16290eff0",
+    "tech_domain": "cloud_platform",
+    "legacy": "on-prem VMware",
+    "modern": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "tradeoffs": "Modern managed services replace on-prem VMware: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_b11cfb281d",
+    "tech_domain": "cloud_platform",
+    "legacy": "monolithic Java application",
+    "modern": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "tradeoffs": "Modern managed services replace monolithic Java application: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_f28dcbfd65",
+    "tech_domain": "cloud_platform",
+    "legacy": "manual deployments",
+    "modern": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "tradeoffs": "Modern managed services replace manual deployments: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_36f76af4ee",
+    "tech_domain": "cybersecurity",
+    "legacy": "perimeter firewall model",
+    "modern": [
+      "identity-based microsegmentation",
+      "ICAM/SSO",
+      "continuous device posture",
+      "SIEM with UEBA"
+    ],
+    "tradeoffs": "Modern managed services replace perimeter firewall model: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_0bd90faab8",
+    "tech_domain": "cybersecurity",
+    "legacy": "static VPN access",
+    "modern": [
+      "identity-based microsegmentation",
+      "ICAM/SSO",
+      "continuous device posture",
+      "SIEM with UEBA"
+    ],
+    "tradeoffs": "Modern managed services replace static VPN access: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_7908b9737f",
+    "tech_domain": "software_dev",
+    "legacy": "legacy COBOL forms",
+    "modern": [
+      "React front-end",
+      "API-first services",
+      "human-centered design",
+      "agile/scaled-agile delivery"
+    ],
+    "tradeoffs": "Modern managed services replace legacy COBOL forms: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_980a06570c",
+    "tech_domain": "software_dev",
+    "legacy": "waterfall delivery",
+    "modern": [
+      "React front-end",
+      "API-first services",
+      "human-centered design",
+      "agile/scaled-agile delivery"
+    ],
+    "tradeoffs": "Modern managed services replace waterfall delivery: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_e29d7c76f9",
+    "tech_domain": "geospatial",
+    "legacy": "desktop GIS workstations",
+    "modern": [
+      "cloud-native geospatial pipeline",
+      "ML-assisted object detection",
+      "STAC imagery catalog"
+    ],
+    "tradeoffs": "Modern managed services replace desktop GIS workstations: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_b933b0f23b",
+    "tech_domain": "geospatial",
+    "legacy": "manual imagery triage",
+    "modern": [
+      "cloud-native geospatial pipeline",
+      "ML-assisted object detection",
+      "STAC imagery catalog"
+    ],
+    "tradeoffs": "Modern managed services replace manual imagery triage: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_e68fb7329b",
+    "tech_domain": "health_it",
+    "legacy": "point-to-point HL7 interfaces",
+    "modern": [
+      "FHIR APIs",
+      "event-driven integration",
+      "consent-aware data sharing"
+    ],
+    "tradeoffs": "Modern managed services replace point-to-point HL7 interfaces: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  },
+  {
+    "id": "mt_c154101338",
+    "tech_domain": "health_it",
+    "legacy": "siloed clinical databases",
+    "modern": [
+      "FHIR APIs",
+      "event-driven integration",
+      "consent-aware data sharing"
+    ],
+    "tradeoffs": "Modern managed services replace siloed clinical databases: lower operational burden, elastic scale, and stronger security posture, at the cost of cloud spend that must be governed.",
+    "when_to_prefer_legacy": "Only when a requirement mandates on-prem/air-gapped operation without an accredited cloud option."
+  }
+]

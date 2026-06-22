@@ -1,0 +1,1490 @@
+[
+  {
+    "notice_id": "23-04",
+    "title": "Cloud Migration Discovery and Strategy Services, IAM Strategy, and Zero Trust Network Access Strategy",
+    "agency": "Indiana Public Retirement System",
+    "agency_abbr": "INPRS",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2024-01-09",
+    "due_date": "2024-02-20",
+    "background": "INPRS, an independent instrumentality of the State of Indiana that administers 16 public retirement funds, is soliciting IT consulting services to assess its current systems and produce a digital transformation roadmap. The engagement covers application assessment and cloud migration strategy, an Identity & Access Management (IAM) strategy, and a SASE/Zero Trust Network Access (ZTNA) strategy.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct an application assessment and develop a digital business adoption and transformation plan covering existing IT assets, dependencies, risks, and cloud service model justification."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide recommendations on cloud deployment models (public, private, hybrid) and service models (IaaS, PaaS, SaaS) and an application disposition strategy (retain, rehost, replatform, repurchase, refactor, retire)."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Develop an Identity & Access Management strategy including MFA, least-privilege access, periodic permission review, and monitoring/auditing of user activity."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Define a SASE and Zero Trust Network Access (ZTNA) strategy integrated with the transformation plan and IAM strategy."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a detailed project plan with tasks, deliverables, resources, and timeline, identifying vendor versus INPRS responsibilities."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "source_url": "https://www.in.gov/inprs/files/RFP23-04CloudMigrationIdentityAccessMgmt.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "atchison-cloud-2025",
+    "title": "Cloud Migration and Endpoint Transition Services",
+    "agency": "City of Atchison, Kansas",
+    "agency_abbr": "Atchison",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2025-07-14",
+    "background": "The City of Atchison, Kansas seeks a vendor to migrate four on-premises servers to the cloud, transition core IT services to Microsoft 365, and modernize infrastructure including migrating Active Directory to Entra ID and file shares to SharePoint/OneDrive.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Migrate Active Directory services to Microsoft 365 Entra ID, ensuring integration with existing authentication and validating security policies and access controls."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Migrate DHCP and DNS services to the on-premises firewall and validate configurations to ensure minimal downtime."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Migrate 13 file shares (~600GB, 300,000 files) to Microsoft 365, distributing data between SharePoint and OneDrive with retained structures, permissions, and integrity verification."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Migrate 18 Windows 11 PCs and upgrade 11 Windows 10 PCs from local AD to Entra ID, and procure/configure 18 new replacement computers."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Design and configure SharePoint sites with appropriate permissions, metadata, versioning, and retention policies."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "source_url": "https://cityofatchison.com/wp-content/uploads/2025/07/cloud-migration-and-endpoint-transition-services.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "002.21.B5",
+    "title": "Managed Security Services Solution",
+    "agency": "Howard County Public School System",
+    "agency_abbr": "HCPSS",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2020-08-05",
+    "due_date": "2020-09-02",
+    "background": "Howard County Public School System (Maryland) seeks a managed detection and response (MDR) security solution for a 77-school district, delivering 24x7 monitoring, threat hunting, and incident response across on-premises and cloud systems.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide monitoring and logging of North/South and East/West network traffic with live data visualization and ingestion of network, system, and cloud data sources."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver 24x7 incident monitoring and alerting with playbooks, proactive threat hunting, AI-based security analytics, and third-party incident response and remediation."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Be staffed by a contractor with extensive SIEM, SOC, and cybersecurity experience providing all hardware, software, installation, monitoring, and support."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support a wide variety of log sources (identity, security events, perimeter/proxy, ERP, threat intel, cloud apps, endpoints) with preferred direct API integration."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a dashboard/portal for live and archival data, custom reporting, incident status, and regular service reviews."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "source_url": "https://purchasing.hcpss.org/sites/default/files/2020-08/RFP%20002.21.B5%20Managed%20Security%20Services%20Solution_0.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "24-033",
+    "title": "Cybersecurity Penetration Testing",
+    "agency": "City of Fremont, California",
+    "agency_abbr": "Fremont",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2024-05-08",
+    "due_date": "2024-06-18",
+    "background": "The City of Fremont, California requests cybersecurity penetration testing of public-facing and internal systems to identify vulnerabilities, benchmark against NIST, and enhance the City's cybersecurity program.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Perform external penetration testing of public-facing systems and internal penetration testing of internal systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct a NIST Cybersecurity Framework assessment and benchmark, referencing NIST SP 800-53 Rev.5 Moderate and Privacy Control Baseline."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Perform a wireless network security assessment of the City's networks."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct a security control review and web application penetration testing."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver an assessment report with a remediation plan and conduct remediation testing after the initial assessment."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "source_url": "https://media.governmentnavigator.com/media/bid/1715620543_RFP_24-033_Cybersecurity_Penetration_Testing.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "17-27",
+    "title": "Data Visualization and Analysis / Business Intelligence Platform",
+    "agency": "City of Ann Arbor, Michigan",
+    "agency_abbr": "Ann Arbor",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2017-09-29",
+    "background": "The City of Ann Arbor seeks a Data Visualization/Business Intelligence platform plus implementation services enabling self-service reporting across City datasets, aggregating localized line-of-business data into an enterprise view.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a self-service BI platform allowing users to report on and analyze City datasets and aggregate localized data into an enterprise view."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support scheduled and ad hoc data refresh and ODBC, API, and flat-file connections, with an API for data access/extraction."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide dashboarding including grouping visualizations, dashboard-level filtering, linking of dashboards, and templates/wizards."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support collaboration including annotation, organizing shared content, and a community of users sharing custom content."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support 'what-if' analysis and export of underlying data, with mobile and Office 365 support."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "source_url": "https://www.a2gov.org/media/twdfx4rh/rfp_17-27_document.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "DHR25008-HDW",
+    "title": "Health Data Warehouse Services",
+    "agency": "State of Delaware, Statewide Benefits Office",
+    "agency_abbr": "Delaware SEBC",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-08-27",
+    "due_date": "2025-10-10",
+    "background": "Delaware's State Employee Benefits Committee seeks a vendor to administer its Health Data Warehouse, storing medical, health management, and pharmacy claims and eligibility data for the ~123,000-member Group Health Insurance Program, with an end-to-end data warehousing and analytics solution.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Offer an end-to-end data warehousing and analytics solution that interfaces with vendor partners to obtain raw data and troubleshoot data file issues."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Ingest monthly claims data feeds from carriers and maintain eligibility/enrollment data."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a dedicated analytic resource onsite or within driving distance of the Statewide Benefits Office for ongoing and ad hoc reporting."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Produce meaningful, timely management reporting and support healthcare consumerism initiatives."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Maintain data security per the State's minimum requirements; non-public State data must not be stored or transferred outside the United States."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "source_url": "https://dhr.delaware.gov/benefits/sebc/documents/2025/0729-health-data-warehouse-rfp.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "2023-070",
+    "title": "SLDS Data Warehouse Mapping to CEDS",
+    "agency": "State of New Hampshire, Education Department",
+    "agency_abbr": "NHED",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "",
+    "background": "The New Hampshire Education Department seeks a vendor to map its State Longitudinal Data System (SLDS) warehouse tables to a Common Educational Data Standards (CEDS) model and create ETL code to migrate data from legacy databases to the new model.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Map approximately 150 SLDS data warehouse tables to the CEDS data model, aligning option sets for lookup tables."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Extend the CEDS data model to incorporate state-specific data elements that do not align with standard CEDS."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Create ETL code (e.g., SSIS) to extract, transform, and load data from the legacy SLDS warehouse into the new CEDS model."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Analyze existing processes and data transformations between data collection systems and the warehouse."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Produce documentation ensuring proper data flow from legacy systems to the CEDS model, including support for Generate reporting."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/rfp-2023-070-ceds-mapping-rfp.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "10089626-20-W",
+    "title": "Mobility Data Analytics Platform",
+    "agency": "City of San Diego, California",
+    "agency_abbr": "San Diego",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2020-02-25",
+    "due_date": "2020-03-30",
+    "background": "The City of San Diego seeks a Data Analytics Platform to monitor compliance with shared mobility device regulations (scooters, e-bikes), ingesting real-time MDS data feeds from multiple operators and supporting 35-50 users across 10+ departments.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Ingest, validate, and aggregate real-time and collected shared-mobility data feeds (MDS) via API from multiple operators."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide monitoring of active devices including speed and geofenced boundaries, and enforcement of device/parking violations with field-staff features."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support program evaluation including operator equity programs, device distribution in communities of concern, and transit planning."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide privacy and security features for sensitive mobility data and communication features for staff, operators, enforcement, and the public."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide technical support and the ability to adapt to the rapidly changing micromobility landscape with planned product updates."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "source_url": "https://www.sandiego.gov/sites/default/files/executed_contract_rfp_10089626-20-w_mobility_data_analytics_platform.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "millcreek-web-2023",
+    "title": "Website Design and Development",
+    "agency": "City of Mill Creek, Washington",
+    "agency_abbr": "Mill Creek",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2023-12-04",
+    "due_date": "2023-12-29",
+    "background": "The City of Mill Creek, Washington seeks a firm to re-design, develop, and implement a new mobile-first website including a CMS and secure hosting, structured into content, design, and development with an Agile approach for ongoing improvements.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct content workshops and produce information architecture (site map, taxonomies, content blocks), a content transition plan, and a governance plan."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver a mobile-first, ADA Priority 2-compliant design with a robust CMS enabling non-technical staff to manage content, using a modular/atomic design approach."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Develop the website with code in version control (Git), responsive images, forms handling, on-site search, and URL redirects."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Implement Schema.org/JSON-LD/OpenGraph annotations and integrate existing third-party platforms."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a single project manager, regular progress reporting, and on-site training plus a training manual for content editors."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "source_url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_9100852/File/RFP2023-COMC_WebsiteDesign.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "2023-352",
+    "title": "Electronic Health Record (EHR) Solution",
+    "agency": "Oneida County Health Department, New York",
+    "agency_abbr": "OCHD",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2023-07-14",
+    "due_date": "2023-08-15",
+    "background": "Oneida County, New York seeks an integrated, cloud-based Electronic Health Record (EHR) solution for its Health Department with case, clinical, and financial management features, integration with New York State public health systems, and migration from eClinicalWorks.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a cloud-based EHR offering real-time access from office or remotely, with an optional disconnected/offline mobile solution."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Offer documentation templates meeting NYSIIS standards and NYS Health Commerce System secure file transfer, exportable as PDF/CSV."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support comprehensive clinical case management and third-party billing, including demographics, admission/transfer/discharge, and referral tracking."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a security strategy including multifactor authentication and ransomware mitigation, plus data backup, ownership, storage, and migration from eClinicalWorks."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide patient portal capabilities including online bill pay, appointment scheduling, and reminders."
+      }
+    ],
+    "_domain_key": "health_it",
+    "source_url": "https://oneidacountyny.gov/assets/Purchasing/Docs/RFPs/RFP-2023-352-Electronic-Health-Record.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "2021-05",
+    "title": "Comprehensive Electronic Health Records System",
+    "agency": "County of Glenn Health and Human Services Agency, California",
+    "agency_abbr": "Glenn County HHSA",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2021-12-10",
+    "background": "Glenn County's Health and Human Services Agency (California) seeks a comprehensive, certified Electronic Health Records system to replace its current vendor-hosted system, providing EHR, billing, claiming, and managed care software with maintenance.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a comprehensive, certified EHR system meeting current standards of administrative simplification required of certified EHR technology."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide integrated electronic health record, billing, claiming, and managed care software with ongoing maintenance."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Demonstrate experience complying with Centers for Medicare & Medicaid Services (CMS) billing requirements."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support multi-site billing with a centralized billing office model and retroactive billing opportunities."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Respond to all functional and technical requirement matrices indicating native, configurable, or custom compliance for each requirement."
+      }
+    ],
+    "_domain_key": "health_it",
+    "source_url": "https://www.countyofglenn.net/sites/default/files/Bid_Manager/RFP%202021-05%20EHRS%20Complete.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "2103-08021",
+    "title": "LiDAR Data Acquisition",
+    "agency": "Cook County Government, Illinois",
+    "agency_abbr": "Cook County",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2021-11-10",
+    "background": "Cook County, Illinois seeks consultants to capture LiDAR data and create county-wide digital elevation products and a new topographic database for its enterprise GIS, conforming to USGS QL1 requirements.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide GPS survey control and perform LiDAR point collection and classification conforming to USGS QL1 and the USGS LiDAR Base Specification."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Produce a Digital Terrain Model (DTM) derived from LiDAR and topographic elevation contours at various intervals."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver tiled raster images and a LAS dataset using the designated tiling scheme."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Design a geodatabase compatible with the County's ArcGIS Enterprise (Esri) platform and the required coordinate standards."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide FGDC CSDGM-compliant metadata and perform quality assurance on all deliverables."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://apps.cookcountyil.gov/Procurement_EDS/FileDropCC/2103-08021.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "RFP-2025-050VF",
+    "title": "Acquisition of County-Wide Orthoimagery and Oblique Imagery",
+    "agency": "Erie County Office of Geographic Information Services",
+    "agency_abbr": "Erie County OGIS",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-12-05",
+    "due_date": "2025-12-22",
+    "background": "Erie County, NY seeks aerial imagery firms to collect and deliver high-resolution county-wide orthogonal and oblique digital aerial imagery over a five-year contract covering ~1,060 square miles, integrating with ESRI ArcGIS and a secure cloud viewer.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Acquire natural color vertical and oblique aerial imagery at minimum 3-inch GSD in developed areas and 6-inch in rural areas, leaf-off, cloud-free, at or below 10,000 ft AGL."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conform collection to ASPRS Positional Accuracy Standards Edition 2 and obtain all military and Air Route Traffic Control clearances."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Orthorectify imagery to NY State Plane West (NAD83, NAVD88) with FGDC-compliant metadata, delivered via cloud within 8 weeks."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a secure web-based imagery viewer with measurement, annotation, swipe, GIS-overlay, and export tools plus annual user training."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver GIS integration including an OGC-compliant streaming API, a REST endpoint, and an ESRI ArcGIS Pro plugin."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://www3.erie.gov/purchasing/sites/www3.erie.gov.purchasing/files/2025-12/rfp-for-ogis-aerial-imagery_2025_1205.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "dubuque-2026-ortho",
+    "title": "2026 Digital Orthophotography",
+    "agency": "County of Dubuque, Iowa",
+    "agency_abbr": "Dubuque County",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-07-11",
+    "due_date": "2025-08-08",
+    "background": "Dubuque County, Iowa seeks mapping firms to perform Spring 2026 leaf-off aerial flights and produce natural color digital orthorectified photography for a new orthophoto base map supporting the GIS parcel database.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Acquire new 4-band (RGBir) aerial photography in Spring 2026 leaf-off using a large-format digital mapping camera meeting ASPRS Class 1, at 0.5-foot GSD."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Collect imagery only when sun angle exceeds 30 degrees, free of clouds, shadows, snow, haze, with forward overlap 57-62% and side overlap 30%."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Produce seamless orthorectified imagery meeting ASPRS Class 1 horizontal accuracy for 1:1,200 scale, referenced to Iowa State Plane North NAD83(2011)/NAVD88."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver aerial triangulation report, surface model, grid-based TIFF and ESRI geodatabase tiles, MrSID imagery, and FGDC metadata."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Complete a ~4 square mile pilot for county review before full production, with final delivery by October 1, 2026."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://dubuquecountyiowa.gov/DocumentCenter/View/7831/Dubuque-County-Aerial-Mapping-PDF",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "durham-tax-parcel-2019",
+    "title": "Tax Parcel Map Project",
+    "agency": "Town of Durham, New Hampshire",
+    "agency_abbr": "Town of Durham NH",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2019-04-05",
+    "background": "The Town of Durham, NH seeks to develop digital tax maps and a GIS-based parcel fabric for ~2,635 parcels, replacing an inaccurate 1998 dataset, using ESRI's parcel fabric and Local Government Information Model.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Compile parcel boundaries using the most recent survey and deed and latest orthography, matching adjoining parcels and maintaining topological integrity with documented sources in metadata."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Build a parcel fabric in NH State Plane (NAD83 US Feet) with FGDC metadata using ESRI parcel fabric, free of overlaps, gaps, or dangles."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Match the parcel layer by Parcel ID with CAMA data and reconcile discrepancies with the Town Assessor."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Produce 24x36-inch tax map sheets and index maps meeting National Map Accuracy Standards, on paper and PDF, plus indexes and an area report."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct public review sessions, provide staff training, and deliver GIS data as file geodatabase feature classes and a layered ArcGIS map document."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://www.ci.durham.nh.us/sites/default/files/fileattachments/assessing/page/55019/parcel-gis_project_rfp_-_durham.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "truckee-aerial-lidar-2025",
+    "title": "Aerial Imagery and Lidar Acquisition Project",
+    "agency": "Town of Truckee",
+    "agency_abbr": "Town of Truckee",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-11-21",
+    "due_date": "2026-01-15",
+    "background": "The Town of Truckee and partner agencies seek aerial orthophotography and LiDAR data collection in the North Lake Tahoe/Truckee area to support planning, asset mapping, forest health, and infrastructure management on a five-year cycle.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Collect orthophotos at 3-inch to 1-inch pixel resolution meeting 2-pixel RMSE accuracy, delivered as 4-band GeoTIFF and ArcGIS mosaic dataset."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Acquire QL1 LiDAR meeting ASPRS QL1 accuracy, delivered as all-point and bare-earth point clouds in LAS 1.4, a DEM, and 1-foot contours."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide GIS feature extractions for pavement, water, and buildings at sub-3-foot horizontal accuracy in a file geodatabase."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Conduct acquisition in a six-week Summer 2026 window around the solstice using California State Plane Zone 2 (NAD83, NAVD88)."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver survey control, aerial triangulation report, accuracy assessment, metadata, and a contingency plan for weather, fire/smoke, and equipment failure."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://www.townoftruckee.gov/DocumentCenter/View/3664",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "FY26-01-RFP",
+    "title": "2026 High Resolution Imagery Collection Project",
+    "agency": "Sacramento Area Council of Governments",
+    "agency_abbr": "SACOG",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-07-02",
+    "due_date": "2025-08-26",
+    "background": "SACOG, representing six counties and twenty-two cities, seeks aerial imagery providers to update orthogonal and oblique imagery for the Sacramento Region Aerial Imagery Cooperative in Feb-Apr 2026, feeding ArcGIS, Intergraph, and AutoCAD systems.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide all flying, photography, aero triangulation, terrain modeling, and processing to produce color digital orthogonal imagery at 3-inch or finer with +/- 2 foot horizontal accuracy (NSSDA)."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Acquire imagery on clear days late Feb-early Apr 2026, leaf-off, sun angle >=30 degrees, correcting building lean in Downtown Sacramento for true-ortho imagery."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Collect 3-inch oblique imagery and deliver georeferenced color TIFF tiles with world files matching the cooperative grid, radiometrically balanced and seamlessly mosaicked."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Establish ground control via GPS surveys conforming to FGCC standards and deliver a pilot of four to six tiles across three pilot areas before full production."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Offer optional USGS QL2 LiDAR co-acquired with imagery in LAS with ASPRS classifications, plus building footprints, and a five-year web distribution service."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "source_url": "https://media.governmentnavigator.com/media/bid/1751569969_2025-07-03_FY26-01-RFP.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "071658",
+    "title": "Maximo Azure Cloud Migration and Support",
+    "agency": "Port of Tacoma",
+    "agency_abbr": "Port of Tacoma",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2022-02-14",
+    "due_date": "2022-03-11",
+    "background": "The Port of Tacoma seeks firms to migrate its on-premises IBM Maximo EAM v7.6 to its Azure tenant and provide ongoing managed administration, patching, upgrade, and support under a three-year contract.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide consulting for Azure deployment architecture, sizing VMs and services in the Port's existing Azure tenant for the Maximo workload."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Perform installation, configuration, data migration, testing, documentation, and go-live support to move on-premises Maximo to Azure with minimal disruption."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Support the existing encrypted SQL Server database, Azure AD/LDAP authentication, and the vScheduler add-on in the cloud."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Meet an 8-hour Recovery Time Objective and 12-hour Recovery Point Objective for the production environment."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide ongoing administration, patching, minor upgrades, and support for a fixed monthly fee with severity-based response/resolution times and a cybersecurity self-assessment."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "source_url": "https://s3.us-west-2.amazonaws.com/portoftacoma.com.if-us-west-2/prod/2022-02/Maximo%20Cloud%20Migration%20and%20Support%20RFP.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "RFP-38-24-002-IT",
+    "title": "Custom Application Development for Public Usage",
+    "agency": "Superior Court of California, County of San Francisco",
+    "agency_abbr": "SF Superior Court",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2025-04-29",
+    "due_date": "2025-05-30",
+    "background": "The San Francisco Superior Court ACCESS Center seeks vendors to design, develop, and deploy a cross-platform, external-facing application for public use, with first iteration go-live within eight months of an ~July 2025 start.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Design, develop, and deploy a mobile-native and web-based cross-platform application for direct public use, including dedicated project management."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Describe the development lifecycle, timelines, and roles, with process maps for each software module (user-facing and administrative)."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide post-deployment support and maintenance with defined response times, SLAs, and escalation procedures."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide an issue management framework covering categorization, severity-based response, security incident handling, and service continuity."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver first iteration go-live within eight months, with remaining time for refinements and release management."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "source_url": "https://sf.courts.ca.gov/system/files/general/rfp-38-24-002-it-custom-application-development-public-usage_0.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "18-04-P",
+    "title": "Mobile Application Development",
+    "agency": "City of Santa Fe",
+    "agency_abbr": "City of Santa Fe",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2017-08-17",
+    "due_date": "2017-09-15",
+    "background": "The City of Santa Fe seeks developers to design, develop, and deploy iOS and Android apps: a tourism wayfinding app and a Summer Youth Culture Passport app, with hosting and maintenance over a multi-year contract.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Develop a free iOS/Android wayfinding app with list and map views, end-route directions, and daily sync of up to 1,000 business listings."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Implement search and advanced filtering (up to 150 categories), login via Facebook/email/phone, an itinerary builder, and push notifications with secure e-commerce and geo-fencing."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Build the Summer Youth Culture Passport app with a QR scanner, virtual passport stamps, progress tracking, and prize redemption."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a web-based data management console and reporting for staff and businesses to update content and pull metrics."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide hosting, app store submission management, ongoing maintenance, annual training, and a privacy policy."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "source_url": "https://santafenm.gov/media/rfps_docs/1804P.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "RFP-26-0047",
+    "title": "Electronic Health Record (EHR) System and Implementation",
+    "agency": "Hidalgo County Health Department and Human Services",
+    "agency_abbr": "Hidalgo County",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2026-03-07",
+    "due_date": "2026-03-25",
+    "background": "Hidalgo County, Texas seeks proposals for an Electronic Health Record (EHR) system and its implementation for its Health Department & Human Services, with detailed requirements and federal compliance attachments.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide an EHR system meeting the requirements in Attachment A, including implementation services for the county Health Department & Human Services."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Submit a complete response via the OpenGov procurement portal or hard copy plus USB in PDF by the deadline."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Comply with federal grant and procurement requirements including 2 CFR 200, FHWA 1273, and Title VI."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Complete required forms including Conflict of Interest, HUB declaration, proposer's affidavit, and deficiencies/deviations."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide references and accept the terms of the draft agreement and insurance requirements."
+      }
+    ],
+    "_domain_key": "health_it",
+    "source_url": "https://media.governmentnavigator.com/media/bid/1773093000_03-09-2026_RFP-26-0047-03-25-04.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "21-RFP-IT-460",
+    "title": "Cyber Security Assessment, Resilience Program, and Implementation Plan",
+    "agency": "City of Gilroy",
+    "agency_abbr": "City of Gilroy",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2021-07-16",
+    "due_date": "2021-08-17",
+    "background": "The City of Gilroy, California seeks a technology security firm to audit and assess the security of the city's network and systems, then create a Cyber Resilience Program and Implementation Plan tied to the CIS Controls.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Perform a comprehensive cyber security assessment including vulnerability assessments and penetration testing across policies, network configs, architecture, wireless, firewall/VPN, servers, VMware, VOIP, mobile, and physical security."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver a gap analysis versus best practices and laws, with threat level, mitigation effort, and estimated resources per finding."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Create a Cyber Resilience Program and Implementation Plan tied to the CIS Controls, with three-year lifecycle effort, personnel, and budget estimates."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Develop a staff training program including new-hire and annual security awareness training and tabletop incident response exercises."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a turnkey solution with all labor and materials; comply with California DOJ/CLETS access and background-check requirements."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "source_url": "https://www.cityofgilroy.org/DocumentCenter/View/11955/21-RFP-IT-460---City-of-Gilroy---Cyber-Security-Assessment-RFP---Final",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "COSITRFP1902",
+    "title": "Managed Detection & Response and Security Assessments",
+    "agency": "City of Snoqualmie",
+    "agency_abbr": "City of Snoqualmie",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "",
+    "due_date": "2019-06-15",
+    "background": "The City of Snoqualmie, Washington seeks a vendor to provide a Managed Detection and Response (MDR) platform plus security assessments, monitoring network security equipment and core servers and forwarding data to a secure operations center.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide an MDR solution that monitors network security equipment and core servers, aggregates and analyzes data at a secure operations center, and reports based on escalation thresholds."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Focus on actionable, real-time monitoring that prioritizes alert volume, applying knowledge of threats across the vendor's monitored customer base."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Perform internal and external network vulnerability assessments, penetration testing, web application testing, and firewall/router configuration reviews."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide data breach risk assessment, incident response program development, ICS security assessment, and security awareness program development."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver implementation, conversion, migration, and training services with payments tied to functionality testing and final acceptance."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "source_url": "https://mrsc.org/getmedia/1f6c3d18-a318-4fb7-b834-fa38114102fa/s63mdrcybersec.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  },
+  {
+    "notice_id": "allentown-data-warehousing-2026",
+    "title": "Data Warehousing Services",
+    "agency": "Allentown School District",
+    "agency_abbr": "ASD",
+    "sector": "civil",
+    "naics": "",
+    "set_aside": "None (full and open)",
+    "contract_type": "TBD",
+    "posted_date": "2026-01-26",
+    "due_date": "2026-02-06",
+    "background": "The Allentown School District (Pennsylvania) seeks a vendor to provide enterprise data warehousing services consolidating instructional and operational systems into a single authoritative warehouse with ETL, cloud warehousing, modeling, and dashboards over a three-year term.",
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "Integrate SIS exports, assessment data, MTSS, and operational systems, support PDE/PIMS structures and submissions, and migrate at least five years of historical data."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide ETL processing, cloud data warehousing, data modeling, and a scalable modern architecture supporting future integrations."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "Deliver instructional and operational dashboards with role-based access and ad hoc and scheduled reporting."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "Ensure FERPA compliance, cybersecurity controls and audit trails, role-based permissions, data governance, and disclosure of any AI use."
+      },
+      {
+        "id": "C.5",
+        "section": "C",
+        "mandatory": true,
+        "text": "Provide a secure cloud-hosted solution with backup, redundancy, disaster recovery, an implementation plan, role-based training, and ongoing support."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "source_url": "https://resources.finalsite.net/images/v1769475596/allentownsdorg/kvuzmogpsmqvqrknc4uu/RFPforDataWarehousingServices12626docx.pdf",
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ]
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ]
+    }
+  }
+]

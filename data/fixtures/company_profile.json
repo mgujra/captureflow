@@ -1,0 +1,61 @@
+{
+  "name": "Example Federal Services Co.",
+  "abbr": "EFSC",
+  "naics": [
+    "541512",
+    "541511",
+    "541519",
+    "541513",
+    "518210"
+  ],
+  "certifications": [
+    "CMMI Level 3 (DEV)",
+    "ISO 9001:2015",
+    "ISO 27001"
+  ],
+  "clearances": [
+    "Facility Clearance: Secret",
+    "Cleared staff: up to TS/SCI"
+  ],
+  "capabilities": [
+    "Data engineering and analytics modernization",
+    "Cloud migration and DevSecOps",
+    "Zero-trust cybersecurity",
+    "Custom software and digital services",
+    "Geospatial and mission data systems"
+  ],
+  "rate_card": {
+    "Program Manager": 195,
+    "Solutions Architect": 210,
+    "Senior Data Engineer": 175,
+    "Data Engineer": 140,
+    "Cloud Engineer": 160,
+    "Cybersecurity Analyst": 165,
+    "Site Reliability Engineer": 170,
+    "Business Analyst": 130,
+    "Scrum Master": 150,
+    "QA Engineer": 125
+  },
+  "key_personnel": [
+    {
+      "name": "A. Whitfield",
+      "role": "Program Manager",
+      "years": 18
+    },
+    {
+      "name": "R. Okonkwo",
+      "role": "Solutions Architect",
+      "years": 15
+    },
+    {
+      "name": "M. Delgado",
+      "role": "Senior Data Engineer",
+      "years": 12
+    },
+    {
+      "name": "J. Park",
+      "role": "Cybersecurity Lead",
+      "years": 14
+    }
+  ]
+}

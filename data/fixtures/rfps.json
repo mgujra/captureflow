@@ -1,0 +1,1007 @@
+[
+  {
+    "notice_id": "EFSC-RFP-001",
+    "title": "Enterprise Data Platform Modernization",
+    "agency": "Department of the Treasury (IRS)",
+    "agency_abbr": "IRS",
+    "sector": "civil",
+    "naics": "541511",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "FFP",
+    "tech_era": "legacy",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-04-12",
+    "due_date": "2026-05-03",
+    "background": "The Government requires the modernization of its Enterprise Data Platform to enhance data processing capabilities and improve overall operational efficiency. The current environment relies on on-premises Hadoop/HDFS, hand-coded ETL processes, and an Oracle data warehouse, which limits scalability and agility in data management. The contractor shall provide a comprehensive solution to transition to a more flexible, cloud-based architecture that supports advanced analytics and data integration.",
+    "scope": [
+      "The contractor shall ingest streaming and batch data from at least five source systems.",
+      "The contractor shall provide a governed data catalog with row-level access control.",
+      "The contractor shall deliver near-real-time analytics dashboards to mission users.",
+      "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall ingest streaming and batch data from at least five source systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide a governed data catalog with row-level access control."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver near-real-time analytics dashboards to mission users."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-002",
+    "title": "Enterprise Data Platform Modernization",
+    "agency": "Department of the Air Force",
+    "agency_abbr": "U.S. Air Force",
+    "sector": "defense",
+    "naics": "541513",
+    "set_aside": "None (full and open)",
+    "contract_type": "CPFF",
+    "tech_era": "modern",
+    "security_baseline": "DoD Impact Level 5 (DISA SRG)",
+    "posted_date": "2026-04-18",
+    "due_date": "2026-05-09",
+    "background": "The Government requires modernization of the existing Enterprise Data Platform utilized by the U.S. Air Force, which currently operates on an on-premises Hadoop/HDFS infrastructure, accompanied by hand-coded Extract, Transform, Load (ETL) processes and an Oracle data warehouse. This modernization effort aims to enhance data processing capabilities, improve efficiency, and ensure scalability to meet evolving mission requirements. The contractor shall propose a comprehensive solution that integrates advanced technologies and methodologies to transition the legacy systems to a more agile and robust data platform.",
+    "scope": [
+      "The contractor shall ingest streaming and batch data from at least five source systems.",
+      "The contractor shall provide a governed data catalog with row-level access control.",
+      "The contractor shall deliver near-real-time analytics dashboards to mission users.",
+      "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall ingest streaming and batch data from at least five source systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide a governed data catalog with row-level access control."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver near-real-time analytics dashboards to mission users."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-003",
+    "title": "Cloud Migration and DevSecOps",
+    "agency": "Department of the Air Force",
+    "agency_abbr": "U.S. Air Force",
+    "sector": "defense",
+    "naics": "518210",
+    "set_aside": "None (full and open)",
+    "contract_type": "FFP",
+    "tech_era": "legacy",
+    "security_baseline": "DoD Impact Level 5 (DISA SRG)",
+    "posted_date": "2026-05-30",
+    "due_date": "2026-07-14",
+    "background": "The Government requires the migration of existing on-premises VMware infrastructure and monolithic Java applications to a cloud-based environment to enhance operational efficiency and scalability. The contractor shall implement DevSecOps practices to automate deployments, ensuring security integration throughout the software development lifecycle. This initiative aims to modernize the current manual deployment processes, improving agility and responsiveness to mission needs.",
+    "scope": [
+      "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime.",
+      "The contractor shall implement infrastructure-as-code for all provisioned resources.",
+      "The contractor shall establish a CI/CD pipeline with automated security scanning.",
+      "The contractor shall provide continuous monitoring and rollback capability."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement infrastructure-as-code for all provisioned resources."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall establish a CI/CD pipeline with automated security scanning."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide continuous monitoring and rollback capability."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-004",
+    "title": "Cloud Migration and DevSecOps",
+    "agency": "Department of Veterans Affairs",
+    "agency_abbr": "VA",
+    "sector": "civil",
+    "naics": "518210",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "T&M",
+    "tech_era": "modern",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-03-20",
+    "due_date": "2026-04-19",
+    "background": "The Government requires the migration of existing on-prem VMware infrastructure and monolithic Java applications to a cloud-based environment to enhance operational efficiency and scalability. The contractor shall implement a DevSecOps framework to automate deployments and integrate security throughout the software development lifecycle. This transition aims to modernize the IT infrastructure, reduce operational overhead, and improve service delivery for the Veterans Affairs sector.",
+    "scope": [
+      "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime.",
+      "The contractor shall implement infrastructure-as-code for all provisioned resources.",
+      "The contractor shall establish a CI/CD pipeline with automated security scanning.",
+      "The contractor shall provide continuous monitoring and rollback capability."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement infrastructure-as-code for all provisioned resources."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall establish a CI/CD pipeline with automated security scanning."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide continuous monitoring and rollback capability."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-005",
+    "title": "Zero Trust Network Implementation",
+    "agency": "Department of Veterans Affairs",
+    "agency_abbr": "VA",
+    "sector": "civil",
+    "naics": "518210",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "FFP",
+    "tech_era": "modern",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-01-16",
+    "due_date": "2026-02-15",
+    "background": "The Government requires the implementation of a Zero Trust Network Architecture to enhance cybersecurity measures and protect sensitive data within the Veterans Affairs (VA) infrastructure. The current environment relies on a perimeter firewall model and static VPN access, which presents vulnerabilities in the face of evolving cyber threats. The contractor shall assess the existing network infrastructure and develop a comprehensive plan to transition to a Zero Trust framework, ensuring robust security protocols and improved access management.",
+    "scope": [
+      "The contractor shall implement a zero-trust architecture aligned to the agency reference model.",
+      "The contractor shall enforce least-privilege access with continuous authentication.",
+      "The contractor shall integrate centralized logging and 24x7 threat monitoring.",
+      "The contractor shall support phased rollout across three operating environments."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 25,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement a zero-trust architecture aligned to the agency reference model."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall enforce least-privilege access with continuous authentication."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall integrate centralized logging and 24x7 threat monitoring."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall support phased rollout across three operating environments."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-006",
+    "title": "Zero Trust Network Implementation",
+    "agency": "Defense Intelligence Agency",
+    "agency_abbr": "DIA",
+    "sector": "national_security",
+    "naics": "541519",
+    "set_aside": "None (full and open)",
+    "contract_type": "CPFF",
+    "tech_era": "modern",
+    "security_baseline": "IC ICD 503 / classified cloud enclave",
+    "posted_date": "2026-03-05",
+    "due_date": "2026-04-04",
+    "background": "The Government requires the implementation of a Zero Trust Network architecture to enhance cybersecurity within the national security sector. The current environment relies on a perimeter firewall model and static VPN access, which poses vulnerabilities that the Zero Trust approach aims to mitigate. The contractor shall develop and deploy a comprehensive strategy that transitions the existing infrastructure to a dynamic, identity-based security model.",
+    "scope": [
+      "The contractor shall implement a zero-trust architecture aligned to the agency reference model.",
+      "The contractor shall enforce least-privilege access with continuous authentication.",
+      "The contractor shall integrate centralized logging and 24x7 threat monitoring.",
+      "The contractor shall support phased rollout across three operating environments."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 30,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement a zero-trust architecture aligned to the agency reference model."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall enforce least-privilege access with continuous authentication."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall integrate centralized logging and 24x7 threat monitoring."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall support phased rollout across three operating environments."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "_outcome": "loss"
+  },
+  {
+    "notice_id": "EFSC-RFP-007",
+    "title": "Digital Services and Custom Software",
+    "agency": "Department of Homeland Security (CISA)",
+    "agency_abbr": "CISA",
+    "sector": "civil",
+    "naics": "541519",
+    "set_aside": "None (full and open)",
+    "contract_type": "T&M",
+    "tech_era": "legacy",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-01-19",
+    "due_date": "2026-02-09",
+    "background": "The Government requires the transition from legacy COBOL-based systems to modern digital services and custom software solutions to enhance operational efficiency and accessibility. The current environment relies on outdated waterfall delivery methodologies, which impede timely updates and responsiveness to user needs. This solicitation seeks qualified contractors to provide innovative software development services that embrace agile methodologies and contemporary technologies, facilitating a seamless transformation to a more effective digital infrastructure.",
+    "scope": [
+      "The contractor shall deliver a Section 508-compliant, user-centered web application.",
+      "The contractor shall expose secure, documented APIs for downstream consumers.",
+      "The contractor shall operate in two-week agile sprints with demonstrable increments.",
+      "The contractor shall achieve an ATO-ready security posture at delivery."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 30,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver a Section 508-compliant, user-centered web application."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall expose secure, documented APIs for downstream consumers."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall operate in two-week agile sprints with demonstrable increments."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall achieve an ATO-ready security posture at delivery."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-008",
+    "title": "Digital Services and Custom Software",
+    "agency": "Department of the Air Force",
+    "agency_abbr": "U.S. Air Force",
+    "sector": "defense",
+    "naics": "518210",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "FFP",
+    "tech_era": "modern",
+    "security_baseline": "DoD Impact Level 5 (DISA SRG)",
+    "posted_date": "2026-05-27",
+    "due_date": "2026-07-01",
+    "background": "The Government requires the development and implementation of digital services and custom software solutions to modernize legacy systems currently reliant on COBOL forms and waterfall delivery methodologies. This initiative aims to enhance operational efficiency, improve user experience, and ensure compliance with contemporary technological standards. The contractor shall provide expertise in agile development practices and modern programming languages to facilitate the transition to a more robust and adaptable software environment.",
+    "scope": [
+      "The contractor shall deliver a Section 508-compliant, user-centered web application.",
+      "The contractor shall expose secure, documented APIs for downstream consumers.",
+      "The contractor shall operate in two-week agile sprints with demonstrable increments.",
+      "The contractor shall achieve an ATO-ready security posture at delivery."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 25,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver a Section 508-compliant, user-centered web application."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall expose secure, documented APIs for downstream consumers."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall operate in two-week agile sprints with demonstrable increments."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall achieve an ATO-ready security posture at delivery."
+      }
+    ],
+    "_domain_key": "custom_software",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-009",
+    "title": "Geospatial Analytics Support",
+    "agency": "National Geospatial-Intelligence Agency",
+    "agency_abbr": "NGA",
+    "sector": "national_security",
+    "naics": "541519",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "CPFF",
+    "tech_era": "modern",
+    "security_baseline": "IC ICD 503 / classified cloud enclave",
+    "posted_date": "2026-05-02",
+    "due_date": "2026-05-23",
+    "background": "The Government requires geospatial analytics support to enhance decision-making capabilities within the national security sector. The current environment relies on desktop Geographic Information System (GIS) workstations and manual imagery triage processes, which necessitate modernization and increased efficiency. The contractor shall provide advanced geospatial analytics solutions, streamlining workflows and improving analytical output.",
+    "scope": [
+      "The contractor shall process high-volume imagery into analysis-ready data products.",
+      "The contractor shall apply ML-assisted detection to reduce analyst workload.",
+      "The contractor shall publish products through a standards-based discovery service.",
+      "The contractor shall maintain provenance and chain-of-custody for all products."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall process high-volume imagery into analysis-ready data products."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall apply ML-assisted detection to reduce analyst workload."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall publish products through a standards-based discovery service."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall maintain provenance and chain-of-custody for all products."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-010",
+    "title": "Geospatial Analytics Support",
+    "agency": "Department of the Army",
+    "agency_abbr": "U.S. Army",
+    "sector": "defense",
+    "naics": "541512",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "T&M",
+    "tech_era": "legacy",
+    "security_baseline": "DoD Impact Level 5 (DISA SRG)",
+    "posted_date": "2026-04-29",
+    "due_date": "2026-06-03",
+    "background": "The Government requires geospatial analytics support to enhance operational efficiency and decision-making capabilities within the U.S. Army. The current environment relies on desktop GIS workstations and manual imagery triage, which necessitates a transition to more advanced and automated geospatial analysis tools. The contractor shall provide expertise in modern geospatial technologies to improve data processing, analysis, and visualization for military applications.",
+    "scope": [
+      "The contractor shall process high-volume imagery into analysis-ready data products.",
+      "The contractor shall apply ML-assisted detection to reduce analyst workload.",
+      "The contractor shall publish products through a standards-based discovery service.",
+      "The contractor shall maintain provenance and chain-of-custody for all products."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall process high-volume imagery into analysis-ready data products."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall apply ML-assisted detection to reduce analyst workload."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall publish products through a standards-based discovery service."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall maintain provenance and chain-of-custody for all products."
+      }
+    ],
+    "_domain_key": "geospatial",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-011",
+    "title": "Health Data Interoperability",
+    "agency": "Department of Health and Human Services",
+    "agency_abbr": "HHS",
+    "sector": "civil",
+    "naics": "541513",
+    "set_aside": "None (full and open)",
+    "contract_type": "FFP",
+    "tech_era": "legacy",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-04-11",
+    "due_date": "2026-05-26",
+    "background": "The Government requires the enhancement of health data interoperability within the civil sector to address existing inefficiencies in data exchange. Currently, the incumbent environment relies on point-to-point HL7 interfaces and maintains siloed clinical databases, which impede comprehensive patient care and data accessibility. The contractor shall develop and implement a robust interoperability framework to facilitate seamless data integration across disparate healthcare systems.",
+    "scope": [
+      "The contractor shall implement FHIR-based interoperability across four clinical systems.",
+      "The contractor shall ensure HIPAA-aligned handling of protected health information.",
+      "The contractor shall provide consent management and audit logging.",
+      "The contractor shall deliver population-health analytics to program staff."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement FHIR-based interoperability across four clinical systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall ensure HIPAA-aligned handling of protected health information."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide consent management and audit logging."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver population-health analytics to program staff."
+      }
+    ],
+    "_domain_key": "health_it",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-012",
+    "title": "Health Data Interoperability",
+    "agency": "Department of the Treasury (IRS)",
+    "agency_abbr": "IRS",
+    "sector": "civil",
+    "naics": "541513",
+    "set_aside": "None (full and open)",
+    "contract_type": "T&M",
+    "tech_era": "modern",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-04-02",
+    "due_date": "2026-05-17",
+    "background": "The Government requires a comprehensive solution to enhance health data interoperability within the Internal Revenue Service (IRS) environment, which currently relies on point-to-point HL7 interfaces and siloed clinical databases. The contractor shall develop and implement a strategy that facilitates seamless data exchange and integration across disparate health information systems. This initiative aims to improve data accessibility, streamline workflows, and support better decision-making in health-related operations.",
+    "scope": [
+      "The contractor shall implement FHIR-based interoperability across four clinical systems.",
+      "The contractor shall ensure HIPAA-aligned handling of protected health information.",
+      "The contractor shall provide consent management and audit logging.",
+      "The contractor shall deliver population-health analytics to program staff."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement FHIR-based interoperability across four clinical systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall ensure HIPAA-aligned handling of protected health information."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide consent management and audit logging."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver population-health analytics to program staff."
+      }
+    ],
+    "_domain_key": "health_it",
+    "_outcome": "loss"
+  },
+  {
+    "notice_id": "EFSC-RFP-013",
+    "title": "Enterprise Data Platform Modernization",
+    "agency": "Department of Veterans Affairs",
+    "agency_abbr": "VA",
+    "sector": "civil",
+    "naics": "541513",
+    "set_aside": "None (full and open)",
+    "contract_type": "FFP",
+    "tech_era": "modern",
+    "security_baseline": "FedRAMP Moderate",
+    "posted_date": "2026-05-31",
+    "due_date": "2026-06-30",
+    "background": "The Government requires the modernization of its current Enterprise Data Platform, which relies on an on-premises Hadoop/HDFS infrastructure, hand-coded Extract, Transform, Load (ETL) processes, and an Oracle data warehouse. The objective of this project is to enhance data accessibility, scalability, and processing efficiency by transitioning to a more robust, cloud-based architecture. The contractor shall provide innovative solutions that streamline data integration and management while ensuring compliance with relevant regulations and standards.",
+    "scope": [
+      "The contractor shall ingest streaming and batch data from at least five source systems.",
+      "The contractor shall provide a governed data catalog with row-level access control.",
+      "The contractor shall deliver near-real-time analytics dashboards to mission users.",
+      "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 25,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall ingest streaming and batch data from at least five source systems."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide a governed data catalog with row-level access control."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall deliver near-real-time analytics dashboards to mission users."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall achieve 99.9% pipeline availability with automated data-quality checks."
+      }
+    ],
+    "_domain_key": "data_engineering",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-014",
+    "title": "Cloud Migration and DevSecOps",
+    "agency": "Office of the Director of National Intelligence",
+    "agency_abbr": "ODNI",
+    "sector": "national_security",
+    "naics": "541519",
+    "set_aside": "Small Business (subcontract goals)",
+    "contract_type": "CPFF",
+    "tech_era": "modern",
+    "security_baseline": "IC ICD 503 / classified cloud enclave",
+    "posted_date": "2026-02-02",
+    "due_date": "2026-02-23",
+    "background": "The Government requires a comprehensive solution for the migration of existing on-premises VMware infrastructure and monolithic Java applications to a cloud-based environment. This initiative aims to implement a DevSecOps framework to streamline and automate deployment processes, reducing manual intervention and enhancing security protocols. The contractor shall provide expertise in cloud architecture, application modernization, and continuous integration/continuous deployment practices to support national security objectives.",
+    "scope": [
+      "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime.",
+      "The contractor shall implement infrastructure-as-code for all provisioned resources.",
+      "The contractor shall establish a CI/CD pipeline with automated security scanning.",
+      "The contractor shall provide continuous monitoring and rollback capability."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 25,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall migrate twelve legacy applications to the cloud with minimal downtime."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement infrastructure-as-code for all provisioned resources."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall establish a CI/CD pipeline with automated security scanning."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall provide continuous monitoring and rollback capability."
+      }
+    ],
+    "_domain_key": "cloud_migration",
+    "_outcome": "win"
+  },
+  {
+    "notice_id": "EFSC-RFP-015",
+    "title": "Zero Trust Network Implementation",
+    "agency": "Defense Logistics Agency",
+    "agency_abbr": "DLA",
+    "sector": "defense",
+    "naics": "541513",
+    "set_aside": "None (full and open)",
+    "contract_type": "FFP",
+    "tech_era": "legacy",
+    "security_baseline": "DoD Impact Level 5 (DISA SRG)",
+    "posted_date": "2026-01-16",
+    "due_date": "2026-02-15",
+    "background": "The Government requires a comprehensive transition from a perimeter firewall model and static VPN access to a Zero Trust Network Architecture (ZTNA) to enhance cybersecurity resilience within the Defense Logistics Agency (DLA). The contractor shall implement a framework that ensures continuous authentication, authorization, and validation of users and devices, regardless of their location. This initiative aims to mitigate risks associated with evolving cyber threats and improve overall network security posture.",
+    "scope": [
+      "The contractor shall implement a zero-trust architecture aligned to the agency reference model.",
+      "The contractor shall enforce least-privilege access with continuous authentication.",
+      "The contractor shall integrate centralized logging and 24x7 threat monitoring.",
+      "The contractor shall support phased rollout across three operating environments."
+    ],
+    "section_L": {
+      "volumes": [
+        "Volume I - Technical",
+        "Volume II - Management",
+        "Volume III - Price"
+      ],
+      "page_limit_technical": 20,
+      "format": "12-pt serif, single-spaced, 1-inch margins; submit PDF + price in Excel"
+    },
+    "section_M": {
+      "factors": [
+        "Technical Approach",
+        "Management Approach",
+        "Past Performance",
+        "Price"
+      ],
+      "basis": "Best value tradeoff; non-price factors when combined are more important than price"
+    },
+    "requirements": [
+      {
+        "id": "C.1",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall implement a zero-trust architecture aligned to the agency reference model."
+      },
+      {
+        "id": "C.2",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall enforce least-privilege access with continuous authentication."
+      },
+      {
+        "id": "C.3",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall integrate centralized logging and 24x7 threat monitoring."
+      },
+      {
+        "id": "C.4",
+        "section": "C",
+        "mandatory": true,
+        "text": "The contractor shall support phased rollout across three operating environments."
+      }
+    ],
+    "_domain_key": "cyber_zero_trust",
+    "_outcome": "win"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bp_245fee1a6f",
+    "topic": "corporate_overview",
+    "text": "Example Federal Services Co. delivers data, cloud, cyber, and digital services to federal missions. Our delivery model pairs senior architects with agile engineering teams and a continuous-ATO security practice."
+  },
+  {
+    "id": "bp_4add097e58",
+    "topic": "certifications",
+    "text": "Our quality and security posture includes CMMI Level 3 (DEV), ISO 9001:2015, ISO 27001. Facility Clearance: Secret Cleared staff: up to TS/SCI."
+  },
+  {
+    "id": "bp_72f55ba7a7",
+    "topic": "security_approach",
+    "text": "We engineer to a continuous-ATO model: security controls are implemented as code, evidence is collected automatically, and authorizing officials receive near-real-time control status."
+  },
+  {
+    "id": "bp_a79256d5a7",
+    "topic": "quality_approach",
+    "text": "Our CMMI Level 3 processes provide repeatable estimation, peer review, and measurable defect containment across the delivery lifecycle."
+  }
+]

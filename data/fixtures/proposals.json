@@ -1,0 +1,391 @@
+[
+  {
+    "doc_id": "PROP-EFSC-RFP-001",
+    "notice_id": "EFSC-RFP-001",
+    "win_loss": "win",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "security-first engineering with continuous ATO",
+      "automation that cuts manual effort and improves data quality"
+    ],
+    "tech_stack": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "legacy_alt": "on-prem Hadoop/HDFS, hand-coded ETL, Oracle data warehouse",
+    "year": 2025,
+    "sections": {
+      "exec_summary": "We will leverage our low-risk, proven delivery team, which has extensive experience working with the IRS, to ensure successful modernization of the Enterprise Data Platform. Our security-first engineering approach prioritizes continuous Authority to Operate (ATO), ensuring compliance and safeguarding sensitive information throughout the project lifecycle. By implementing robust automation solutions, we will significantly reduce manual effort and enhance data quality, leading to more reliable insights. Our commitment to these principles will drive efficiency and effectiveness in achieving the IRS's modernization goals.",
+      "technical_approach": "We will ingest streaming and batch data from at least five source systems using Kinesis streaming and S3 data lake for efficient data storage. Our team will implement AWS Glue with Apache Spark for data transformation, ensuring that we create a governed data catalog with row-level access control. We will utilize dbt for building and managing our data models to support near-real-time analytics dashboards for mission users. To guarantee 99.9% pipeline availability, we will incorporate automated data-quality checks throughout the data processing workflow. Our approach will ensure that all components work seamlessly to deliver timely, accurate analytics while maintaining strict governance standards.",
+      "management_approach": "We will implement an agile management approach that emphasizes iterative development and continuous feedback to ensure project alignment with IRS priorities. Our team will proactively identify and assess risks, employing mitigation strategies to address potential challenges before they impact project timelines. We will staff the project with highly skilled professionals who possess expertise in IRS operations and agile methodologies, ensuring effective collaboration and knowledge transfer. Regular check-ins and adaptive planning will keep our efforts aligned with IRS goals and stakeholder expectations.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable enterprise data platform modernization engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 12,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $1,860,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-002",
+    "notice_id": "EFSC-RFP-002",
+    "win_loss": "win",
+    "win_themes": [
+      "human-centered design that drives user adoption",
+      "measurable mission outcomes delivered in the first 90 days",
+      "low-risk, proven delivery team with relevant agency experience"
+    ],
+    "tech_stack": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "legacy_alt": "",
+    "year": 2025,
+    "sections": {
+      "exec_summary": "We will implement a human-centered design approach to ensure that our Enterprise Data Platform Modernization aligns with user needs, driving high adoption rates among personnel. Our team commits to delivering measurable mission outcomes within the first 90 days, demonstrating immediate value to the Air Force. With a low-risk strategy, we leverage our proven delivery team's extensive experience with similar agency projects to mitigate potential challenges. This combination of user focus, rapid results, and experienced execution positions us as the ideal partner for this modernization effort.",
+      "technical_approach": "We will ingest streaming and batch data from at least five source systems using Kinesis for real-time data and AWS Glue with Apache Spark for batch processing, ensuring a seamless flow into our S3 data lake. Our team will implement a governed data catalog with row-level access control to maintain data security and compliance. We will utilize dbt for data transformation and to ensure high-quality data is accessible for analytics. For near-real-time analytics dashboards, we will leverage Redshift and the lakehouse architecture to provide mission users with timely insights. We will achieve 99.9% pipeline availability by integrating automated data-quality checks throughout the data pipeline.",
+      "management_approach": "We will implement an Agile management approach that emphasizes iterative development and continuous feedback to adapt to changing requirements. Our team will conduct regular risk assessments to identify potential challenges early and develop mitigation strategies to ensure project success. We will leverage a cross-functional staffing model to ensure that the right expertise is available at each stage of the project, enhancing collaboration and efficiency. Continuous communication will be a priority, allowing us to stay aligned with U.S. Air Force objectives and priorities throughout the project lifecycle.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the DoD Impact Level 5 (DISA SRG) clearance requirements.",
+      "past_performance": "EFSC has delivered comparable enterprise data platform modernization engagements across the defense sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed CPFF price reflects approximately 12,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $1,860,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-003",
+    "notice_id": "EFSC-RFP-003",
+    "win_loss": "win",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "human-centered design that drives user adoption",
+      "modern, managed-cloud architecture that reduces total cost of ownership"
+    ],
+    "tech_stack": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "legacy_alt": "on-prem VMware, monolithic Java application, manual deployments",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "We will leverage our proven delivery team, which has extensive experience with U.S. Air Force projects, to ensure a low-risk migration to the cloud. Our human-centered design approach will prioritize user needs, driving higher adoption rates and satisfaction among personnel. We will implement a modern, managed-cloud architecture that not only enhances performance but also significantly reduces total cost of ownership. This comprehensive strategy will enable the Air Force to achieve its mission objectives efficiently and effectively.",
+      "technical_approach": "We will migrate the twelve legacy applications to the cloud using containerized microservices on EKS to ensure minimal downtime during the transition. Our team will implement Terraform for infrastructure-as-code to provision all necessary resources, enhancing consistency and repeatability. We will establish a CI/CD pipeline utilizing GitHub Actions, incorporating automated security scanning at each stage to ensure compliance and security. Our deployment strategy will leverage blue/green deploys to facilitate seamless transitions and reduce risk during application updates. Additionally, we will implement continuous monitoring and rollback capabilities to quickly address any issues that arise post-deployment.",
+      "management_approach": "We will implement an Agile management approach to ensure rapid adaptability and responsiveness to changing requirements within the U.S. Air Force projects. Our team will conduct regular risk assessments to identify potential challenges early and develop mitigation strategies to minimize impact. Staffing will be aligned with project needs, ensuring we have the right mix of skills and expertise available at all times. We will maintain open communication channels to foster collaboration and ensure all team members are aligned with project goals.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the DoD Impact Level 5 (DISA SRG) clearance requirements.",
+      "past_performance": "EFSC has delivered comparable cloud migration and devsecops engagements across the defense sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 18,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $2,790,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-004",
+    "notice_id": "EFSC-RFP-004",
+    "win_loss": "win",
+    "win_themes": [
+      "human-centered design that drives user adoption",
+      "modern, managed-cloud architecture that reduces total cost of ownership",
+      "security-first engineering with continuous ATO"
+    ],
+    "tech_stack": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "legacy_alt": "",
+    "year": 2023,
+    "sections": {
+      "exec_summary": "We will implement a human-centered design approach to ensure user adoption and satisfaction throughout the cloud migration process. Our modern, managed-cloud architecture will optimize resources, significantly reducing total cost of ownership while enhancing operational efficiency. We prioritize security-first engineering practices, integrating continuous Authority to Operate (ATO) processes to ensure compliance and risk management. This comprehensive strategy guarantees a seamless transition to the cloud, empowering the VA with innovative solutions that meet both user needs and security requirements.",
+      "technical_approach": "We will migrate the twelve legacy applications to the cloud using containerized microservices deployed on Amazon EKS, ensuring minimal downtime through strategic planning and execution. Our team will implement Terraform for infrastructure-as-code, allowing us to provision and manage resources efficiently and consistently. We will establish a CI/CD pipeline using GitHub Actions, incorporating automated security scanning to maintain compliance and security throughout the development lifecycle. To enhance deployment reliability, we will utilize blue/green deploys, allowing for seamless transitions between application versions. Continuous monitoring and rollback capabilities will be integrated into the deployment process, ensuring swift recovery in case of issues post-migration.",
+      "management_approach": "We will implement an Agile management approach to enhance collaboration and adaptability throughout the project lifecycle. Our team will conduct regular risk assessments to identify and mitigate potential issues proactively, ensuring project milestones are met on time. We will allocate skilled personnel with relevant experience and expertise to each phase of the project, ensuring efficient and effective execution. By fostering open communication and continuous feedback, we will maintain alignment with the VA's objectives and requirements.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable cloud migration and devsecops engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed T&M price reflects approximately 24,000 labor hours at a blended rate of $175/hr plus cloud Other Direct Costs, for an estimated $4,200,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-005",
+    "notice_id": "EFSC-RFP-005",
+    "win_loss": "win",
+    "win_themes": [
+      "human-centered design that drives user adoption",
+      "measurable mission outcomes delivered in the first 90 days",
+      "security-first engineering with continuous ATO"
+    ],
+    "tech_stack": [
+      "identity-based microsegmentation",
+      "ICAM/SSO",
+      "continuous device posture",
+      "SIEM with UEBA"
+    ],
+    "legacy_alt": "",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "We will implement a Zero Trust Network that prioritizes human-centered design, ensuring seamless user adoption across VA facilities. Our approach guarantees measurable mission outcomes within the first 90 days, allowing us to demonstrate tangible improvements in security and efficiency. By employing security-first engineering practices, we will facilitate continuous Authorization to Operate (ATO), maintaining compliance while minimizing disruptions. Our commitment to these themes ensures a robust, user-friendly network that enhances security and mission success for the VA.",
+      "technical_approach": "We will implement identity-based microsegmentation to enforce least-privilege access, ensuring that users only have access to the resources necessary for their roles. Our team will integrate ICAM/SSO solutions for continuous authentication, maintaining stringent security as users access various applications. We will deploy continuous device posture assessments to verify the security status of endpoints before allowing access. To enhance threat detection, we will utilize SIEM with UEBA for centralized logging and 24x7 threat monitoring across all environments. Our phased rollout strategy will ensure a smooth transition across the three operating environments, minimizing disruption while maximizing security effectiveness.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and responsiveness to project changes, enabling us to deliver high-quality results efficiently. Our team will conduct regular risk assessments to identify potential challenges early, allowing us to mitigate issues proactively. We will staff the project with experienced professionals who possess the necessary skills and knowledge to meet VA requirements effectively. Continuous communication and collaboration will be prioritized to ensure alignment with VA goals throughout the project lifecycle.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable zero trust network implementation engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 24,000 labor hours at a blended rate of $165/hr plus cloud Other Direct Costs, for an estimated $3,960,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-006",
+    "notice_id": "EFSC-RFP-006",
+    "win_loss": "loss",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "human-centered design that drives user adoption",
+      "security-first engineering with continuous ATO"
+    ],
+    "tech_stack": [
+      "identity-based microsegmentation",
+      "ICAM/SSO",
+      "continuous device posture",
+      "SIEM with UEBA"
+    ],
+    "legacy_alt": "",
+    "year": 2025,
+    "sections": {
+      "exec_summary": "We will implement a Zero Trust Network that leverages our low-risk, proven delivery team with extensive experience in relevant agency environments. Our approach prioritizes human-centered design, ensuring that user adoption is maximized through intuitive interfaces and clear workflows. We will employ security-first engineering practices that integrate continuous Authority to Operate (ATO) processes, maintaining compliance while enhancing security posture. This comprehensive strategy will deliver a robust network solution that meets the evolving needs of the agency.",
+      "technical_approach": "We will implement identity-based microsegmentation to enforce least-privilege access across all environments, ensuring that users can only access the resources necessary for their roles. Our team will deploy ICAM/SSO solutions to facilitate continuous authentication, enhancing security while streamlining user access. We will maintain continuous device posture monitoring to assess compliance and identify vulnerabilities in real-time. Centralized logging will be integrated with a SIEM solution featuring UEBA capabilities, enabling 24x7 threat monitoring and rapid incident response. Our phased rollout approach will ensure a smooth transition across the three operating environments while aligning with the agency reference model for zero-trust architecture.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and responsiveness to evolving requirements. Our team will conduct regular risk assessments to identify and mitigate potential challenges proactively. We will assign dedicated resources with expertise in intelligence analysis and software development to maintain project momentum. Continuous collaboration and iterative feedback loops will drive our staffing strategy, ensuring we have the right skills at every project phase.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the IC ICD 503 / classified cloud enclave clearance requirements.",
+      "past_performance": "EFSC has delivered comparable zero trust network implementation engagements across the national_security sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed CPFF price reflects approximately 18,000 labor hours at a blended rate of $165/hr plus cloud Other Direct Costs, for an estimated $2,970,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-007",
+    "notice_id": "EFSC-RFP-007",
+    "win_loss": "win",
+    "win_themes": [
+      "modern, managed-cloud architecture that reduces total cost of ownership",
+      "security-first engineering with continuous ATO",
+      "automation that cuts manual effort and improves data quality"
+    ],
+    "tech_stack": [
+      "React front-end",
+      "API-first services",
+      "human-centered design",
+      "agile/scaled-agile delivery"
+    ],
+    "legacy_alt": "legacy COBOL forms, waterfall delivery",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "We will deliver a modern, managed-cloud architecture that reduces total cost of ownership while providing scalable solutions tailored to CISA's needs. Our team emphasizes security-first engineering, ensuring continuous Authority to Operate (ATO) to maintain compliance and safeguard sensitive data. By integrating automation, we will significantly cut manual effort and enhance data quality, leading to more efficient operations. Together, these elements will create a robust digital service and custom software framework that aligns with CISA's mission and objectives.",
+      "technical_approach": "We will develop a Section 508-compliant web application using React for the front-end, ensuring an intuitive user experience through human-centered design principles. Our team will implement API-first services, exposing secure and well-documented APIs for seamless integration with downstream consumers. We will operate in two-week agile sprints, delivering demonstrable increments that allow for continuous feedback and iterative improvements. Our approach will include rigorous security assessments to achieve an ATO-ready posture at delivery. We are committed to maintaining compliance and ensuring that our solutions meet all required standards.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and responsiveness in our project execution for CISA. Our team will conduct regular risk assessments to identify and mitigate potential challenges proactively, ensuring project timelines and objectives remain on track. We will leverage a skilled and dedicated staffing model, utilizing cross-functional teams to enhance collaboration and innovation. By fostering a culture of continuous improvement, we will adapt our strategies based on feedback and project outcomes.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable digital services and custom software engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed T&M price reflects approximately 18,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $2,790,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-008",
+    "notice_id": "EFSC-RFP-008",
+    "win_loss": "win",
+    "win_themes": [
+      "security-first engineering with continuous ATO",
+      "human-centered design that drives user adoption",
+      "measurable mission outcomes delivered in the first 90 days"
+    ],
+    "tech_stack": [
+      "React front-end",
+      "API-first services",
+      "human-centered design",
+      "agile/scaled-agile delivery"
+    ],
+    "legacy_alt": "",
+    "year": 2025,
+    "sections": {
+      "exec_summary": "We will implement security-first engineering practices to ensure continuous Authorization to Operate (ATO), safeguarding sensitive Air Force data throughout the development lifecycle. Our team prioritizes human-centered design, focusing on user needs to drive adoption and enhance overall satisfaction with the digital solutions. Within the first 90 days, we will deliver measurable mission outcomes, demonstrating our commitment to providing immediate value. This approach ensures that our digital services and custom software not only meet requirements but also significantly contribute to the Air Force's operational effectiveness.",
+      "technical_approach": "We will develop a Section 508-compliant, user-centered web application using React for the front-end, ensuring a responsive and intuitive user experience. Our team will implement API-first services to expose secure and well-documented APIs for downstream consumers, facilitating seamless integration. We will operate in two-week agile sprints, delivering demonstrable increments that allow for continuous feedback and adaptation. Human-centered design principles will guide our development process, ensuring that user needs are prioritized at every stage. Finally, we will ensure that the application meets all necessary security requirements to achieve an ATO-ready posture upon delivery.",
+      "management_approach": "We will implement an Agile management approach to ensure rapid adaptability and responsiveness to the Air Force's evolving needs. Our team will conduct regular risk assessments to identify and mitigate potential challenges, ensuring project timelines and budgets remain on track. We will staff our team with experienced professionals who possess the necessary skills to deliver high-quality results efficiently. Continuous communication and collaboration with Air Force stakeholders will drive alignment and enhance project outcomes.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the DoD Impact Level 5 (DISA SRG) clearance requirements.",
+      "past_performance": "EFSC has delivered comparable digital services and custom software engagements across the defense sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 18,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $2,790,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-009",
+    "notice_id": "EFSC-RFP-009",
+    "win_loss": "win",
+    "win_themes": [
+      "automation that cuts manual effort and improves data quality",
+      "security-first engineering with continuous ATO",
+      "measurable mission outcomes delivered in the first 90 days"
+    ],
+    "tech_stack": [
+      "cloud-native geospatial pipeline",
+      "ML-assisted object detection",
+      "STAC imagery catalog"
+    ],
+    "legacy_alt": "",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "We will provide innovative geospatial analytics support that automates processes to significantly reduce manual effort and enhance data quality. Our security-first engineering approach ensures that we achieve continuous Authority to Operate (ATO), safeguarding sensitive information throughout the project. Within the first 90 days, we will deliver measurable mission outcomes, demonstrating our commitment to rapid and effective results. Our team's expertise positions us to meet and exceed NGA's requirements while driving efficiency and security.",
+      "technical_approach": "We will develop a cloud-native geospatial pipeline to efficiently process high-volume imagery into analysis-ready data products. Our team will implement ML-assisted object detection to automate and enhance the accuracy of data interpretation, significantly reducing the analyst's workload. We will utilize a STAC imagery catalog to ensure that all processed products are easily discoverable through a standards-based discovery service. To maintain rigorous standards, we will document provenance and ensure a robust chain-of-custody for all products generated. Our approach ensures that all deliverables meet the highest quality and compliance standards.",
+      "management_approach": "We will implement an Agile management approach to ensure adaptability and responsiveness to changing requirements throughout the project lifecycle. Our team will conduct regular risk assessments to identify potential challenges and develop mitigation strategies proactively, ensuring project continuity and success. We will staff the project with experienced professionals who possess the necessary skills and certifications to meet NGA's specific needs. Continuous training and collaboration will be prioritized to enhance team performance and maintain alignment with NGA's objectives.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the IC ICD 503 / classified cloud enclave clearance requirements.",
+      "past_performance": "EFSC has delivered comparable geospatial analytics support engagements across the national_security sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed CPFF price reflects approximately 24,000 labor hours at a blended rate of $165/hr plus cloud Other Direct Costs, for an estimated $3,960,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-010",
+    "notice_id": "EFSC-RFP-010",
+    "win_loss": "win",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "measurable mission outcomes delivered in the first 90 days",
+      "automation that cuts manual effort and improves data quality"
+    ],
+    "tech_stack": [
+      "cloud-native geospatial pipeline",
+      "ML-assisted object detection",
+      "STAC imagery catalog"
+    ],
+    "legacy_alt": "desktop GIS workstations, manual imagery triage",
+    "year": 2023,
+    "sections": {
+      "exec_summary": "We will leverage our low-risk, proven delivery team, which has extensive experience working with the U.S. Army and relevant agencies. Our approach ensures measurable mission outcomes within the first 90 days, demonstrating our commitment to delivering tangible results swiftly. By implementing automation, we will significantly reduce manual effort and enhance data quality, allowing for more accurate geospatial analytics. Our team is dedicated to providing effective solutions that meet the Army\u2019s strategic objectives.",
+      "technical_approach": "We will implement a cloud-native geospatial pipeline to efficiently process high-volume imagery into analysis-ready data products. Our team will utilize ML-assisted object detection to automate the identification of relevant features, significantly reducing the workload for analysts. We will establish a STAC imagery catalog to support the publication of products through a standards-based discovery service, ensuring easy access and usability. Additionally, we will maintain rigorous provenance and chain-of-custody practices for all products, guaranteeing data integrity and traceability. Our approach prioritizes efficiency, accuracy, and compliance with industry standards.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and adaptability throughout the project lifecycle, allowing for iterative progress and regular feedback from stakeholders. Our team will conduct thorough risk assessments to identify potential challenges early, developing mitigation strategies to minimize impact on project timelines and objectives. We will staff the project with skilled personnel, ensuring that each team member has clearly defined roles and responsibilities aligned with project goals. Regular training and collaboration sessions will be organized to foster a cohesive team environment and enhance overall performance.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the DoD Impact Level 5 (DISA SRG) clearance requirements.",
+      "past_performance": "EFSC has delivered comparable geospatial analytics support engagements across the defense sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed T&M price reflects approximately 18,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $2,790,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-011",
+    "notice_id": "EFSC-RFP-011",
+    "win_loss": "win",
+    "win_themes": [
+      "measurable mission outcomes delivered in the first 90 days",
+      "automation that cuts manual effort and improves data quality",
+      "security-first engineering with continuous ATO"
+    ],
+    "tech_stack": [
+      "FHIR APIs",
+      "event-driven integration",
+      "consent-aware data sharing"
+    ],
+    "legacy_alt": "point-to-point HL7 interfaces, siloed clinical databases",
+    "year": 2023,
+    "sections": {
+      "exec_summary": "We will deliver measurable mission outcomes within the first 90 days by implementing targeted health data interoperability solutions that enhance communication between systems. Our automation processes will significantly reduce manual efforts, ensuring higher data quality and reliability. We prioritize security-first engineering, utilizing continuous Authority to Operate (ATO) practices to safeguard sensitive health information. This approach not only meets regulatory requirements but also fosters trust among stakeholders in our commitment to data integrity and security.",
+      "technical_approach": "We will implement FHIR APIs to ensure seamless interoperability across the four clinical systems, enabling real-time data exchange. Our approach will utilize event-driven integration to facilitate timely updates and notifications, enhancing system responsiveness. We will incorporate consent-aware data sharing mechanisms to ensure that all data exchanges comply with HIPAA regulations and respect patient privacy. Our team will establish robust consent management and audit logging processes to track data access and modifications effectively. Finally, we will deliver population health analytics that provide actionable insights to program staff, supporting informed decision-making and improved health outcomes.",
+      "management_approach": "We will implement an Agile project management approach to ensure adaptability and responsiveness to HHS requirements. Our team will conduct regular risk assessments to identify and mitigate potential issues, promoting proactive problem-solving. We will staff the project with experienced professionals who possess the necessary skills and expertise to meet HHS objectives. Continuous communication and collaboration will be prioritized to keep all stakeholders informed and engaged throughout the project lifecycle.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable health data interoperability engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 18,000 labor hours at a blended rate of $175/hr plus cloud Other Direct Costs, for an estimated $3,150,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-012",
+    "notice_id": "EFSC-RFP-012",
+    "win_loss": "loss",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "modern, managed-cloud architecture that reduces total cost of ownership",
+      "human-centered design that drives user adoption"
+    ],
+    "tech_stack": [
+      "FHIR APIs",
+      "event-driven integration",
+      "consent-aware data sharing"
+    ],
+    "legacy_alt": "",
+    "year": 2023,
+    "sections": {
+      "exec_summary": "We will leverage our low-risk, proven delivery team, equipped with extensive experience working with federal agencies, to ensure seamless project execution. Our modern, managed-cloud architecture will significantly reduce the total cost of ownership while enhancing system performance and scalability. We prioritize human-centered design principles that drive user adoption and ensure that end-users can effectively interact with the health data systems. By focusing on these key areas, we will deliver a robust solution that meets the IRS's health data interoperability goals.",
+      "technical_approach": "We will implement FHIR APIs to enable seamless interoperability across the four clinical systems, ensuring real-time data exchange. Our approach includes event-driven integration to facilitate timely updates and notifications, enhancing system responsiveness. We will ensure HIPAA-aligned handling of protected health information by implementing robust security protocols throughout the data flow. Our consent-aware data sharing framework will empower patients while maintaining detailed audit logging for compliance and accountability. Additionally, we will develop population health analytics tools that provide actionable insights to program staff, enabling data-driven decision-making.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and responsiveness to changing IRS requirements, allowing for iterative development and continuous feedback. Our team will conduct regular risk assessments to identify, mitigate, and manage potential challenges throughout the project lifecycle. We will maintain a dedicated staffing model that aligns skilled resources with project needs, ensuring that expertise is available when required. By fostering collaboration and open communication, we will create a productive environment that drives project success.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable health data interoperability engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed T&M price reflects approximately 24,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $3,720,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-013",
+    "notice_id": "EFSC-RFP-013",
+    "win_loss": "win",
+    "win_themes": [
+      "low-risk, proven delivery team with relevant agency experience",
+      "modern, managed-cloud architecture that reduces total cost of ownership",
+      "measurable mission outcomes delivered in the first 90 days"
+    ],
+    "tech_stack": [
+      "S3 data lake",
+      "AWS Glue + Apache Spark",
+      "Kinesis streaming",
+      "dbt",
+      "Redshift/lakehouse"
+    ],
+    "legacy_alt": "",
+    "year": 2025,
+    "sections": {
+      "exec_summary": "We will leverage our low-risk, proven delivery team with extensive experience working with the VA to ensure a seamless transition to a modernized enterprise data platform. Our managed-cloud architecture will significantly reduce the total cost of ownership while enhancing data accessibility and security. Within the first 90 days, we will deliver measurable mission outcomes that align with the VA's strategic goals. Our commitment to continuous improvement will further drive efficiency and effectiveness throughout the project lifecycle.",
+      "technical_approach": "We will ingest both streaming and batch data from at least five source systems using Kinesis for real-time data streams and AWS Glue for batch processing. Our team will implement a governed data catalog leveraging AWS Glue's capabilities to ensure row-level access control and data governance. We will utilize dbt to create transform models that enhance data quality and maintain consistency across our data architecture. For analytics, we will deliver near-real-time dashboards powered by Redshift and the lakehouse architecture, ensuring users have immediate access to insights. We will achieve 99.9% pipeline availability through automated data-quality checks integrated into our ETL processes, enabling us to proactively address any issues that arise.",
+      "management_approach": "Our team will implement an Agile management approach to ensure adaptability and responsiveness throughout the project lifecycle. We will conduct regular sprint reviews and retrospectives to continuously assess progress and mitigate risks early. Our staffing strategy includes leveraging cross-functional teams to enhance collaboration and efficiency, ensuring that all necessary expertise is available at each stage. We will prioritize clear communication channels to facilitate real-time feedback and quick decision-making among team members.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the FedRAMP Moderate clearance requirements.",
+      "past_performance": "EFSC has delivered comparable enterprise data platform modernization engagements across the civil sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 18,000 labor hours at a blended rate of $175/hr plus cloud Other Direct Costs, for an estimated $3,150,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-014",
+    "notice_id": "EFSC-RFP-014",
+    "win_loss": "win",
+    "win_themes": [
+      "human-centered design that drives user adoption",
+      "measurable mission outcomes delivered in the first 90 days",
+      "automation that cuts manual effort and improves data quality"
+    ],
+    "tech_stack": [
+      "containerized microservices on EKS",
+      "Terraform IaC",
+      "CI/CD with GitHub Actions",
+      "blue/green deploys"
+    ],
+    "legacy_alt": "",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "Our team will leverage human-centered design principles to ensure user adoption throughout the cloud migration and DevSecOps processes. We commit to delivering measurable mission outcomes within the first 90 days, providing immediate value and demonstrating our effectiveness. By implementing automation, we will significantly reduce manual efforts, leading to enhanced data quality and efficiency. This approach positions us to meet the challenges of modernizing your operations while aligning with ODNI\u2019s strategic objectives.",
+      "technical_approach": "We will migrate the twelve legacy applications to the cloud using containerized microservices on Amazon EKS, ensuring minimal downtime through strategic blue/green deployments. Our team will implement Terraform for infrastructure-as-code, allowing us to provision and manage all resources consistently and efficiently. We will establish a CI/CD pipeline utilizing GitHub Actions, incorporating automated security scanning to ensure compliance and security throughout the development lifecycle. Continuous monitoring will be integrated into the deployment process, enabling us to detect issues in real-time. Additionally, we will implement rollback capabilities to swiftly revert to previous stable versions if necessary.",
+      "management_approach": "We will implement an agile management approach that allows for iterative development and rapid response to changing requirements. Our team will conduct regular risk assessments to identify potential challenges early, ensuring we can mitigate issues before they impact project timelines. We will staff our project with experienced professionals who possess the necessary skills and expertise to meet ODNI's objectives effectively. By fostering a collaborative environment, we will enhance communication and ensure alignment with ODNI's mission throughout the project lifecycle.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the IC ICD 503 / classified cloud enclave clearance requirements.",
+      "past_performance": "EFSC has delivered comparable cloud migration and devsecops engagements across the national_security sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed CPFF price reflects approximately 18,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $2,790,000 base-year value. Option years apply 3% escalation."
+    }
+  },
+  {
+    "doc_id": "PROP-EFSC-RFP-015",
+    "notice_id": "EFSC-RFP-015",
+    "win_loss": "win",
+    "win_themes": [
+      "measurable mission outcomes delivered in the first 90 days",
+      "modern, managed-cloud architecture that reduces total cost of ownership",
+      "low-risk, proven delivery team with relevant agency experience"
+    ],
+    "tech_stack": [
+      "identity-based microsegmentation",
+      "ICAM/SSO",
+      "continuous device posture",
+      "SIEM with UEBA"
+    ],
+    "legacy_alt": "perimeter firewall model, static VPN access",
+    "year": 2024,
+    "sections": {
+      "exec_summary": "We will implement a Zero Trust Network that delivers measurable mission outcomes within the first 90 days, ensuring immediate value for the DLA. Our modern, managed-cloud architecture is designed to reduce the total cost of ownership while enhancing security and operational efficiency. Our low-risk delivery team brings proven experience from similar projects within federal agencies, ensuring a smooth transition and successful implementation. We are committed to aligning our approach with DLA\u2019s strategic goals and priorities to achieve long-term success.",
+      "technical_approach": "We will implement identity-based microsegmentation to enforce least-privilege access, ensuring that users can only access the resources necessary for their roles. Our team will integrate ICAM/SSO solutions to facilitate continuous authentication, enhancing security while streamlining user access. We will continuously monitor device posture to ensure compliance with security policies and adapt access privileges dynamically. Our centralized logging will be integrated with a SIEM solution that includes UEBA for real-time threat detection and analysis, enabling 24x7 monitoring. We will support a phased rollout across three operating environments to ensure a smooth transition and minimize disruption to agency operations.",
+      "management_approach": "We will implement an Agile management approach to ensure flexibility and responsiveness to DLA's evolving requirements. Our team will conduct regular risk assessments to identify and mitigate potential challenges throughout the project lifecycle. We will prioritize staffing with skilled professionals who have experience in defense logistics and Agile methodologies. This combination will enable us to deliver high-quality results on time and within budget.",
+      "staffing": "Key personnel include A. Whitfield (Program Manager, 18 yrs) and R. Okonkwo (Solutions Architect, 15 yrs). The team is staffed from our rate-card labor categories and meets the DoD Impact Level 5 (DISA SRG) clearance requirements.",
+      "past_performance": "EFSC has delivered comparable zero trust network implementation engagements across the defense sector, with CPARS ratings of Very Good to Exceptional, demonstrating relevant scope, complexity, and agency context.",
+      "pricing_summary": "Proposed FFP price reflects approximately 24,000 labor hours at a blended rate of $155/hr plus cloud Other Direct Costs, for an estimated $3,720,000 base-year value. Option years apply 3% escalation."
+    }
+  }
+]

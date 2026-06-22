@@ -1,0 +1,65 @@
+{
+  "mode": "local",
+  "provider": "template",
+  "n_held_out": 3,
+  "per_rfp": [
+    {
+      "notice": "EFSC-RFP-001",
+      "domain": "data_engineering",
+      "era": "legacy",
+      "compliance_coverage": 100.0,
+      "grounding": 1.0,
+      "retrieval_domain_prec": 1.0,
+      "modernization": true,
+      "non_plagiarism": 0.798,
+      "win_theme_responsiveness": 0.643
+    },
+    {
+      "notice": "EFSC-RFP-002",
+      "domain": "data_engineering",
+      "era": "modern",
+      "compliance_coverage": 100.0,
+      "grounding": 1.0,
+      "retrieval_domain_prec": 1.0,
+      "modernization": true,
+      "non_plagiarism": 0.798,
+      "win_theme_responsiveness": 0.8
+    },
+    {
+      "notice": "EFSC-RFP-011",
+      "domain": "health_it",
+      "era": "legacy",
+      "compliance_coverage": 100.0,
+      "grounding": 1.0,
+      "retrieval_domain_prec": 0.0,
+      "modernization": true,
+      "non_plagiarism": 0.874,
+      "win_theme_responsiveness": 0.692
+    }
+  ],
+  "summary": {
+    "compliance_coverage": 100.0,
+    "grounding": 1.0,
+    "retrieval_domain_prec": 0.667,
+    "modernization": 1.0,
+    "non_plagiarism": 0.823,
+    "win_theme_responsiveness": 0.712
+  },
+  "thresholds": {
+    "compliance_coverage": 100.0,
+    "grounding": 0.8,
+    "retrieval_domain_prec": 0.5,
+    "non_plagiarism": 0.7,
+    "win_theme_responsiveness": 0.3,
+    "modernization": 1.0
+  },
+  "gates": {
+    "compliance_coverage": true,
+    "grounding": true,
+    "retrieval_domain_prec": true,
+    "non_plagiarism": true,
+    "win_theme_responsiveness": true,
+    "modernization": true
+  },
+  "overall_pass": true
+}
